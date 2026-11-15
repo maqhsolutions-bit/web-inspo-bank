@@ -7,7 +7,7 @@
 > Runs locally on `http://localhost:3001` via Next.js 15 App Router.
 
 ## Last Updated
-2026-11-10 04:33 by Antigravity (Gemini 3.8 Flash) — Verified build, committed Cowork UI polish fixes, and pushed to origin/main. Live site auto-deployed at https://web-inspo-bank.vercel.app.
+2026-11-15 15:56 by Antigravity (Gemini 4 Argon) — Applied **6–13 Nov 2026 Universal Workflow Sync (Bucket 1 Governance ONLY)**: upgraded `.agents/AGENTS.md`, `CLAUDE.md`, and `STATUS.md` to **13 Nov 2026 (`Hydrogen High` / `XHigh` / `Opus 5.5`)** model routing, Zero Local PC Paths in external deliverables, Single-Path ` ```text ` blocks, `E1` Explicit UTF-8 without BOM / LF Law, `>2 GB` `browser_recordings` cleanup, and `STATUS.md` absorbed-preference logging while preserving `Frieren`, port `3001`, and Vercel auto-deploy setup.
 
 ## Active Session
 Live production deployment running at https://web-inspo-bank.vercel.app | Local dev server running on http://localhost:3001
@@ -20,7 +20,7 @@ Live production deployment running at https://web-inspo-bank.vercel.app | Local 
 
 - **[ROLE & DIVISION OF LABOR — Cowork & Antigravity]:**
   - **Claude Cowork (Claude Opus 5.5):** Lead Design Engineer & Component Crafter. When you share a website reference, screenshot, or video, Cowork crafts the self-contained component in `registry/components/[category]/` adhering to Bakaus "Quieter UI" and Kowalski tactile micro-interaction standards.
-  - **Antigravity (Gemini 3.8 Flash):** Local Runtime & Test Harness. Runs the local dev server (`npm run dev` on port 3001), runs visual audits, verifies static builds (`npm run build`), and manages clean git operations.
+  - **Antigravity (Gemini 4 Hydrogen High / Gemini 4 Argon):** Local Runtime & Test Harness. Runs the local dev server (`npm run dev` on port 3001), runs visual audits, verifies static builds (`npm run build`), and manages clean git operations.
 
 - **[COMPONENT REGISTRY PROTOCOL]:**
   - Every new design inspiration component is added to `registry/components.ts`.
@@ -30,6 +30,13 @@ Live production deployment running at https://web-inspo-bank.vercel.app | Local 
 ---
 
 ## Session History
+
+### [Antigravity · Gemini 4 Argon] 2026-11-15 15:56
+- **Completed:**
+  - **Absorbed Universal Workflow Sync (6–13 Nov 2026 Pack, Bucket 1 Governance Only):**
+    - Upgraded `.agents/AGENTS.md` and `CLAUDE.md` to the **13 Nov 2026 Hydrogen High vs. XHigh Routing Table** (`Gemini 4 Hydrogen (High)` for ~80% everyday execution/builds, `Gemini 4 Hydrogen (XHigh)` / `Claude Opus 5.5` on the 5 triggers, `Gemini 4 Argon (High)` backup).
+    - Codified Zero Local PC Paths in external deliverables, Single-Path ` ```text ` code blocks, `E1` Explicit UTF-8 without BOM & Pure LF line endings, `>2 GB` `browser_recordings` (>48h) cleanup, and logging absorbed preferences onto `STATUS.md`.
+    - Fixed cross-folder AI staff references inside `CLAUDE.md` (`Maki Zenin` in `AdShield AI`, `Tifa Lockhart [FFVII]` in `Slice of Life Game` / `Game Dev`) while preserving 100% of `Frieren`, port `3001`, and Vercel auto-deploy workflows.
 
 ### [Antigravity · Gemini 3.8 Flash] 2026-11-10 04:33
 - **Completed:**
