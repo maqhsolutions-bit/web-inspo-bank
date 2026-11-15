@@ -7,7 +7,7 @@
 > Runs locally on `http://localhost:3001` via Next.js 15 App Router.
 
 ## Last Updated
-2026-11-15 18:35 by Antigravity (Gemini 4 Argon) — Renamed `Web Inspo Bank`'s Solo Master AI Staff from Frieren to **Reina** (*Tekken 8* archetype) across `CLAUDE.md`, `.agents/AGENTS.md`, `Finance/finance_tax_playbook.md`, Global `AGENTS.md`, and all peer repositories; Pillar 4 LHDN Tax Mastery & `Chun-Li` (`Personal`) aligned.
+2026-11-15 18:56 by Antigravity (Gemini 4 Argon) — Finalized `Web Inspo Bank`'s Solo Master AI Staff as **Reina** (*Tekken 8* archetype) with Pillar 4 LHDN Tax Mastery (`Finance/finance_tax_playbook.md`) and aligned the 5-folder roster (`Hinata`, `Maki Zenin`, `Reina`, `Tifa Lockhart`, `Chun-Li`) after retiring `Template Digital Marketing`.
 
 ## Active Session
 Live production deployment running at https://web-inspo-bank.vercel.app | Local dev server running on http://localhost:3001
