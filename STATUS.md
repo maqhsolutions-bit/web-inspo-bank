@@ -7,7 +7,7 @@
 > Runs locally on `http://localhost:3001` via Next.js 15 App Router.
 
 ## Last Updated
-2026-11-15 18:16 by Antigravity (Gemini 4 Hydrogen High) — Added **Pillar 4: Studio Finance, Licensing Bookkeeping & LHDN Tax Management (`Finance/finance_tax_playbook.md`)** directly into **Frieren**'s Solo Master AI Staff jobscope (`CLAUDE.md`, `.agents/AGENTS.md`) and updated cross-folder Solo Master map (`Chun-Li` named in `Personal`) per user's universal preference.
+2026-11-15 18:35 by Antigravity (Gemini 4 Argon) — Renamed `Web Inspo Bank`'s Solo Master AI Staff from Frieren to **Reina** (*Tekken 8* archetype) across `CLAUDE.md`, `.agents/AGENTS.md`, `Finance/finance_tax_playbook.md`, Global `AGENTS.md`, and all peer repositories; Pillar 4 LHDN Tax Mastery & `Chun-Li` (`Personal`) aligned.
 
 ## Active Session
 Live production deployment running at https://web-inspo-bank.vercel.app | Local dev server running on http://localhost:3001
@@ -18,7 +18,7 @@ Live production deployment running at https://web-inspo-bank.vercel.app | Local 
 
 ## Cross-Platform Open Items
 
-- **[UNIVERSAL PREFERENCE · Antigravity (Gemini 4 Hydrogen High) — 15 Nov] Universal LHDN Tax Management Expertise in Every Solo Master Chief + `Personal` Named `Chun-Li`:** Added **Pillar 4 (Studio Finance, Licensing Bookkeeping & LHDN Tax Management)** directly to **Frieren** (`Finance/finance_tax_playbook.md` — Form B, MyInvois RM3m exemption, Figma/font/Vercel deductibility, 10% foreign SaaS WHT awareness, Schedule 3 workstation capital allowance, CP500, and 7-year audit trail) and synced `Personal` = **`Chun-Li`** across `CLAUDE.md` and Global `AGENTS.md` | `Finance/finance_tax_playbook.md`
+- **[UNIVERSAL PREFERENCE · Antigravity (Gemini 4 Argon) — 15 Nov] `Web Inspo Bank` Renamed to `Reina` (*Tekken 8*) + Universal LHDN Tax Mastery + `Personal` Named `Chun-Li`:** Renamed `Web Inspo Bank`'s Solo Master AI Staff from Frieren to **`Reina`** (*Tekken 8* archetype), with **Pillar 4 (Studio Finance, Licensing Bookkeeping & LHDN Tax Management)** (`Finance/finance_tax_playbook.md` — Form B, MyInvois RM3m exemption, Figma/font/Vercel deductibility, 10% foreign SaaS WHT awareness, Schedule 3 workstation capital allowance, CP500, and 7-year audit trail), and synced `Personal` = **`Chun-Li`** across `CLAUDE.md`, `.agents/AGENTS.md`, and Global `AGENTS.md` | `Finance/finance_tax_playbook.md`
 
 - **[ROLE & DIVISION OF LABOR — Cowork & Antigravity]:**
   - **Claude Cowork (Claude Opus 5.5):** Lead Design Engineer & Component Crafter. When you share a website reference, screenshot, or video, Cowork crafts the self-contained component in `registry/components/[category]/` adhering to Bakaus "Quieter UI" and Kowalski tactile micro-interaction standards.
@@ -33,10 +33,10 @@ Live production deployment running at https://web-inspo-bank.vercel.app | Local 
 
 ## Session History
 
-### [Antigravity · Gemini 4 Hydrogen High] 2026-11-15 18:16
+### [Antigravity · Gemini 4 Argon] 2026-11-15 18:35
 - **Completed:**
   - Created [`Finance/finance_tax_playbook.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/Finance/finance_tax_playbook.md) tailored to design studio & UI licensing operations (Form B, MyInvois RM3,000,000 threshold, Figma/font/Vercel/UI library deductibility, 10% Section 109B foreign SaaS WHT flag, workstation Capital Allowance & Schedule 3 write-offs, CP500, and 7-year retention).
-  - Updated [`CLAUDE.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/CLAUDE.md) and [`.agents/AGENTS.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/.agents/AGENTS.md) to expand **Frieren** to 4 Pillars and update `Personal` Solo Master to **`Chun-Li`**.
+  - Renamed `Web Inspo Bank`'s Solo Master AI Staff from Frieren to **`Reina`** (*Tekken 8* archetype) across [`CLAUDE.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/CLAUDE.md), [`.agents/AGENTS.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/.agents/AGENTS.md), [`Finance/finance_tax_playbook.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/Finance/finance_tax_playbook.md), Global `AGENTS.md`, and peer repos, expanding her jobscope to 4 Pillars and syncing `Personal` Solo Master = **`Chun-Li`**.
 
 ### [Antigravity · Gemini 4 Argon] 2026-11-15 15:56
 - **Completed:**
