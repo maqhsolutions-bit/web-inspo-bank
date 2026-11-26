@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Web Inspo Bank — Living Component & Website Reference Studio",
   description:
-    "Curated collection of interactive Next.js UI components and 29 reference websites across 8 categories with side-by-side design and technical analysis.",
+    "Curated collection of interactive Next.js UI components and 28 reference websites across 8 categories with side-by-side design and technical analysis.",
   robots: {
     index: false,
     follow: false,

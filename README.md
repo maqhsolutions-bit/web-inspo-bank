@@ -1,6 +1,6 @@
 # Web Inspo Bank — Living Component & Website Reference Studio
 
-A private, interactive web design showcase and shared website reference archive for every web project built across our workspaces. Hosted at [`https://web-inspo-bank.vercel.app`](https://web-inspo-bank.vercel.app) (`/` for interactive UI components, `/references` for the 29-site website inspiration library).
+A private, interactive web design showcase and shared website reference archive for every web project built across our workspaces. Hosted at [`https://web-inspo-bank.vercel.app`](https://web-inspo-bank.vercel.app) (`/` for interactive UI components, `/references` for the 28-site website inspiration library).
 
 ---
 
@@ -27,7 +27,7 @@ http://localhost:3001/references
    - Desktop (`100%`), Tablet (`768px`), and Mobile (`390px`) viewport switcher plus View Code / Copy Code / Copy for AI controls.
 
 2. **Shared Website Reference Library (`/references`):**
-   - Covers **29 websites** sorted across all **8 website types**:
+   - Covers **28 websites** sorted across all **8 website types**:
      1. SaaS and Software
      2. Personal Brand and Freelancer
      3. Corporate and B2B

@@ -7,7 +7,7 @@
 > Runs locally on `http://localhost:3001` via Next.js 15 App Router.
 
 ## Last Updated
-2026-11-26 23:05 by Antigravity (Gemini 4 Neon XHigh) — Integrated all 29 reference websites across 8 types (78 screenshots, project-neutral Cowork design notes, and verified Antigravity technical notes side by side) into `/references` (`https://web-inspo-bank.vercel.app/references`), synced Shared Web Inspo Library preferences, verified `npx tsc --noEmit` + `npm run build` (`○ /` & `○ /references`), and prepared Vercel deploy.
+2026-11-26 23:58 by Antigravity (Gemini 4 Hydrogen High) — Removed incomplete `laundry-stations` entry from `registry/references.ts` (now 28 reference sites across 8 types), synced metadata/docs counts, verified `npx tsc --noEmit` + `npm run build`, and pushed live to Vercel.
 
 ## Live URLs
 Live production deployment running at https://web-inspo-bank.vercel.app (UI Components) and https://web-inspo-bank.vercel.app/references (Shared Website Reference Library) | Local dev server running on http://localhost:3001
@@ -23,6 +23,12 @@ Live production deployment running at https://web-inspo-bank.vercel.app (UI Comp
 ---
 
 ## Session History
+
+### [Antigravity · Gemini 4 Hydrogen High] 2026-11-26 23:58
+- **Completed:**
+  - Removed the incomplete `laundry-stations` (`laundrystations.com.my`) entry from `registry/references.ts` (`Corporate and B2B` now `6` sites; total catalog now `28` reference websites across `8` types).
+  - Updated static metadata and docs (`app/layout.tsx`, `app/references/page.tsx`, `README.md`) to reflect `28` reference websites.
+  - Rotated oldest session (`2026-11-15 18:35`) verbatim to [`archive/STATUS_history_archive.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web Inspo Bank/archive/STATUS_history_archive.md) (5 active sessions retained).
 
 ### [Antigravity · Gemini 4 Neon XHigh] 2026-11-26 23:05
 - **Completed:**
@@ -46,8 +52,3 @@ Live production deployment running at https://web-inspo-bank.vercel.app (UI Comp
 - **Completed:**
   - Added **Universal AI & Workflow Automation Mastery** (general API/webhook/cron/MCP automation + **Hermes Agent** VPS active focus: design-inspiration intake/scraping, UI trend digests, SQLite run log, and Graduated Telegram Approval) to **Reina** (*Tekken 8*) in [`CLAUDE.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/CLAUDE.md) and [`.agents/AGENTS.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/.agents/AGENTS.md).
   - Verified active session count remains well within the 15-session Rule 57 cap.
-
-### [Antigravity · Gemini 4 Argon] 2026-11-15 18:35
-- **Completed:**
-  - Created [`Finance/finance_tax_playbook.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/Finance/finance_tax_playbook.md) tailored to design studio & UI licensing operations (Form B, MyInvois RM3,000,000 threshold, Figma/font/Vercel/UI library deductibility, 10% Section 109B foreign SaaS WHT flag, workstation Capital Allowance & Schedule 3 write-offs, CP500, and 7-year retention).
-  - Renamed `Web Inspo Bank`'s Solo Master AI Staff from Frieren to **`Reina`** (*Tekken 8* archetype) across [`CLAUDE.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/CLAUDE.md), [`.agents/AGENTS.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/.agents/AGENTS.md), [`Finance/finance_tax_playbook.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/Finance/finance_tax_playbook.md), Global `AGENTS.md`, and peer repos, expanding her jobscope to 4 Pillars and syncing `Personal` Solo Master = **`Chun-Li`**.

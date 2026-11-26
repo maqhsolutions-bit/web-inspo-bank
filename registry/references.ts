@@ -388,7 +388,7 @@ export const REFERENCE_SITES: ReferenceSite[] = [
     },
   },
 
-  // 3. Corporate and B2B (7)
+  // 3. Corporate and B2B (6)
   {
     id: "vrs",
     name: "VR Solutions (VRS)",
@@ -574,34 +574,6 @@ export const REFERENCE_SITES: ReferenceSite[] = [
         "Verified:  Chromium load: 1,315 KB total (37 requests, 79 KB JS, 884 KB images, 27 KB CSS, 320 DOM nodes — cleanest DOM among WordPress sites).",
       stackFit:
         "Great precedent for low-DOM (320 nodes) authority sites; replicate count-up stats with a 15-line React IntersectionObserver + rAF hook (0 KB GSAP).",
-    },
-  },
-  {
-    id: "laundry-stations",
-    name: "Laundry Stations",
-    url: "https://laundrystations.com.my/",
-    type: "Corporate and B2B",
-    ownerCredit: "Laundry Stations Sdn Bhd (via Senicode)",
-    addedDate: "2026-11-26",
-    captureStatus: "unavailable",
-    statusNote: "Unavailable: site HTML loads, but 42 Breakdance CSS/JS plugin assets return HTTP 404 on origin.",
-    screenshots: {},
-    designNotes: {
-      whatWorks:
-        "Visual capture unavailable because origin stylesheets returned 404 across both browser sessions; retained in catalog for future verification once repaired.",
-      whatToBorrow:
-        "Re-evaluate visual direction only after the live domain restores its broken stylesheet pipeline.",
-      howToDoBetter:
-        "Verify production styling integrity after deployments so broken CSS cache paths never ship unstyled HTML.",
-    },
-    technicalNotes: {
-      stack: "Cloudflare (DYNAMIC), WordPress + Breakdance 2.0.0 (82 KB HTML, 1,527ms TTFB, 75 <img>, Google Fonts CDN).",
-      motionAndEffects:
-        "HTML references gsap@3.12.2, ScrollTrigger, AwesomeMenu, BreakdanceEntrance, and BreakdancePopup, all failing to initialize.",
-      mobileAndPerf:
-        "Verified:  Retry root cause: /wp-content/uploads/breakdance/css/global-settings.css, post-17.css, and 42 Breakdance plugin assets return HTTP 404, causing runtime ReferenceErrors and unstyled SSR HTML.",
-      stackFit:
-        "Reinforces immutable content-hashed CSS chunks in Next.js (_next/static/...) so HTML and CSS versions can never drift into 404 mismatches.",
     },
   },
 
