@@ -7,7 +7,7 @@
 > Runs locally on `http://localhost:3001` via Next.js 15 App Router.
 
 ## Last Updated
-2026-11-20 00:18 by Antigravity (Orchestrator (Neon)) — Executed Single-Home workflow & quota optimization (slim Global `AGENTS.md`, `Cowork = Claude` platform separation, `STATUS.md` pruned losslessly to last 5 sessions + open items, replaced retired `## Active Session` with `## Live URLs`, and deduplicated `.agents/AGENTS.md` / `CLAUDE.md`).
+2026-11-24 23:25 by Antigravity (Gemini 4 Neon XHigh) — Removed Interactive Process Canvas, Layered Visual Graphics & Static CLI Deploy Pre-Flight from `CLAUDE.md` per user scope realignment (keeping `Web Inspo Bank` strictly a Next.js UI component bank).
 
 ## Live URLs
 Live production deployment running at https://web-inspo-bank.vercel.app | Local dev server running on http://localhost:3001
@@ -22,6 +22,10 @@ Live production deployment running at https://web-inspo-bank.vercel.app | Local 
 ---
 
 ## Session History
+
+### [Antigravity · Gemini 4 Neon XHigh] 2026-11-24 23:25
+- **Completed:**
+  - Reverted earlier 24 Nov Interactive Process Canvas, Static CLI Deploy Pre-Flight, and Layered Visual/Poster Graphics additions from [`CLAUDE.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/CLAUDE.md) per user scope realignment so `Web Inspo Bank` remains strictly a Next.js UI component bank (and rotated `2026-11-10 04:33` remains in [`archive/STATUS_history_archive.md`](file:///c:/Users/Lenovo/OneDrive/Desktop/Vibe%20Code/Web%20Inspo%20Bank/archive/STATUS_history_archive.md); 5 active sessions retained).
 
 ### [Antigravity · Orchestrator (Neon)] 2026-11-20 00:18
 - **Completed:**
@@ -45,9 +49,3 @@ Live production deployment running at https://web-inspo-bank.vercel.app | Local 
     - Upgraded `.agents/AGENTS.md` and `CLAUDE.md` to the **13 Nov 2026 Hydrogen High vs. XHigh Routing Table** (`Gemini 4 Hydrogen (High)` for ~80% everyday execution/builds, `Gemini 4 Hydrogen (XHigh)` / `Claude Opus 5.5` on the 5 triggers, `Gemini 4 Argon (High)` backup).
     - Codified Zero Local PC Paths in external deliverables, Single-Path ` ```text ` code blocks, `E1` Explicit UTF-8 without BOM & Pure LF line endings, `>2 GB` `browser_recordings` (>48h) cleanup, and logging absorbed preferences onto `STATUS.md`.
     - Fixed cross-folder AI staff references inside `CLAUDE.md` (`Maki Zenin` in `AdShield AI`, `Tifa Lockhart [FFVII]` in `Slice of Life Game` / `Game Dev`) while preserving 100% of `Frieren`, port `3001`, and Vercel auto-deploy workflows.
-
-### [Antigravity · Gemini 3.8 Flash] 2026-11-10 04:33
-- **Completed:**
-  - Absorbed Cowork's live Vercel deployment report: project successfully deployed live to **`https://web-inspo-bank.vercel.app`**.
-  - Verified static production build (`npm run build`) incorporating Cowork's header badge wrapping fix and sidebar model alignment (0 errors).
-  - Committed and pushed all updates directly to `origin/main` to trigger Vercel continuous deployment.
