@@ -1,9 +1,21 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Web Inspo Bank — Living Component & Inspiration Studio",
-  description: "Curated collection of interactive UI components, animations, navbars, and bento grids for client and personal web builds.",
+  title: "Web Inspo Bank — Living Component & Website Reference Studio",
+  description:
+    "Curated collection of interactive Next.js UI components and 29 reference websites across 8 categories with side-by-side design and technical analysis.",
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#09090b",
 };
 
 export default function RootLayout({

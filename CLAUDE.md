@@ -64,5 +64,13 @@
 
 ---
 
+## Shared Web Inspo Library For All Websites (User — 26 Nov 2026)  [ALREADY SHARED]
+- **One standard inspo library for every website we build** (Krevelio, client sites, KR pages, game landing pages): it lives in this **Web Inspo Bank** project (`https://web-inspo-bank.vercel.app/references`, GitHub + Vercel), sorted by website type (SaaS and Software, Personal Brand and Freelancer, Corporate and B2B, Travel and Property, E-commerce and Sales Pages, Education and Training, Sports and Racing, Web Studio). Project folders keep only a pointer and their own project-specific takeaways.
+- **References are inspiration, not templates:** take the feel, improvise, add new ideas and optimise further; never copy a reference's layout or clone site code/assets. Keep screenshots internal with owner credits, and record project-neutral `What works`, `What to borrow`, and `How to do it better` notes.
+- Cowork can read the library through its Vercel link (`https://web-inspo-bank.vercel.app/references`); new references arrive via a `STATUS.md` handoff to Antigravity.
+- **Every reference gets two analyses, one per platform:** Cowork does the design analysis (look, feel, layout, motion as experienced); Antigravity does the technical analysis of the same links (stack, motion libraries, how each effect is built, phone performance, what fits our stack), and both live side by side per site in Web Inspo Bank. Whenever Cowork analyses new references, it logs a matching `[HANDOFF → ANTIGRAVITY]` in `STATUS.md` with the full link list.
+
+---
+
 ## Response Formatting  [COWORK ONLY]
 - Close replies with a concise 1–3 sentence conclusion (`**Bottom line:**` or `**Next step:**`).

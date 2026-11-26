@@ -1,6 +1,6 @@
-# Web Inspo Bank — Living Component & Inspiration Studio
+# Web Inspo Bank — Living Component & Website Reference Studio
 
-A private, interactive web application and design inspiration bank. Every design reference, animation, navbar, bento grid, or interactive widget is stored as a living, self-contained React + Tailwind + Framer Motion component ready to drop into client websites or personal projects.
+A private, interactive web design showcase and shared website reference archive for every web project built across our workspaces. Hosted at [`https://web-inspo-bank.vercel.app`](https://web-inspo-bank.vercel.app) (`/` for interactive UI components, `/references` for the 29-site website inspiration library).
 
 ---
 
@@ -10,71 +10,46 @@ A private, interactive web application and design inspiration bank. Every design
 # 1. Install dependencies
 npm install
 
-# 2. Run local development server (runs on port 3001)
+# 2. Run local development server (port 3001)
 npm run dev
 
 # 3. Open in browser
 http://localhost:3001
+http://localhost:3001/references
 ```
 
 ---
 
-## What Was Built in Web Inspo Bank
+## What Lives Here
 
-1. **Standalone Architecture & Multiplatform Handoff:**
-   - Isolated at `D:\Web Inspo Bank` (and local `Web Inspo Bank`).
-   - Equipped with `STATUS.md`, `CLAUDE.md`, and `.agents/AGENTS.md` so Claude Cowork (Opus 5.5) and Antigravity can collaborate seamlessly on design components.
+1. **Interactive UI Components (`/`):**
+   - Self-contained React + Tailwind + Framer Motion components in `registry/components/[category]/[ComponentName].tsx`, registered in `registry/components.ts`.
+   - Desktop (`100%`), Tablet (`768px`), and Mobile (`390px`) viewport switcher plus View Code / Copy Code / Copy for AI controls.
 
-2. **Interactive Showcase Features:**
-   - **Real-Time Interactive Canvas:** Every component is rendered live with real hover states, animations, and clickable controls.
-   - **Viewport Simulator (Desktop | Tablet | Mobile):** Test how any component behaves at full width, 768px tablet, or 390px mobile phone with a single click.
-   - **Instant Search & Category Filtering:** Filter across *Text Animations, Navbars, Bento Grids, Hero Sections, Interactive Widgets, Micro-Interactions, Scroll Dynamics, and 3D & WebGL*.
-   - **One-Click Code & Prompt Copying:**
-     - **View Code:** Opens a clean, dark modal with full syntax-highlighted TSX code.
-     - **Copy Code:** Copies clean, production-ready Tailwind + Framer Motion TSX to your clipboard.
-     - **Copy for AI:** Generates a pre-calibrated prompt ready to paste into Claude Cowork (Opus 5.5) or Antigravity to build it into your projects.
-
-3. **Seeded with 3 Award-Winning Components:**
-   - **AppleBlurFadeText** (*Text Animations*): Progressive word-by-word blur-to-focus typography entrance animation with spring easing and a live replay button.
-   - **FloatingGlassNavbar** (*Navbars*): Centered floating pill navbar with active sliding indicator pill, frosted-glass backdrop blur, and responsive mobile toggle.
-   - **GlowBentoCard** (*Bento Grids*): Cursor-tracking radial border spotlight glow with senior Bakaus typography and optical checkmark hierarchy.
-
-4. **Clean Git Initialization & Pre-Push Build Check:**
-   - `npm run build` compiled 100% cleanly (4/4 static pages, zero type errors).
-   - Initialized Git on branch `main`.
+2. **Shared Website Reference Library (`/references`):**
+   - Covers **29 websites** sorted across all **8 website types**:
+     1. SaaS and Software
+     2. Personal Brand and Freelancer
+     3. Corporate and B2B
+     4. Travel and Property
+     5. E-commerce and Sales Pages
+     6. Education and Training
+     7. Sports and Racing
+     8. Web Studio
+   - Stores **links + internal screenshots (`public/inspo/<site-slug>/`) + side-by-side notes only** (project-neutral Cowork Design notes alongside Antigravity Technical notes). Never clones external site code or assets, credits each site owner, and sets `X-Robots-Tag: noindex, nofollow`.
 
 ---
 
-## Multi-Platform Division of Labor
+## Multi-Platform Roles
 
-This workspace is designed for seamless cross-platform collaboration between **Claude Cowork (Claude Opus 5.5)** and **Antigravity (Gemini 3.8 Flash)**:
-
-1. **Claude Cowork (running Claude Opus 5.5):**
-   - Lead Design Engineer & Master Architect.
-   - Authors new components in `registry/components/[category]/[ComponentName].tsx`.
-   - Applies Bakaus "Quieter UI" and Kowalski tactile micro-interaction standards.
-
-2. **Antigravity (running Gemini 3.8 Flash):**
-   - Local Runtime & Test Harness.
-   - Runs local dev server on `http://localhost:3001`.
-   - Conducts Chrome DevTools visual audits & pre-push builds (`npm run build`).
-   - Executes clean conventional git commits.
-
-3. **Baton Handoff:**
-   - Synchronized via `STATUS.md`.
+- **Claude Cowork (`Claude Opus 5.5`):** Design-first planning (`PLAN.md`), design/security audits, visual judgment QA, and project-neutral Design Analysis (*What works / What to borrow / How to do it better*).
+- **Antigravity (`Reina` — `Neon` / `Hydrogen`):** Technical planning (`Neon`), implementation & build (`Hydrogen`), technical analysis of reference URLs (*stack, motion libraries, mobile weight, Next.js 16 + Vercel fit*), `375px` & `1280px+` Chrome DevTools QA, `npm run build`, git push, and Vercel deployment.
 
 ---
 
-## How to Add a New Inspo Component
+## How to Add a Reference Website
 
-1. Create a self-contained component file in `registry/components/[category]/[ComponentName].tsx`.
-2. Register it in `registry/components.ts`:
-   - `id`: unique slug
-   - `title`: human-readable title
-   - `category`: e.g. "Text Animations", "Navbars", "Bento Grids", "Hero Sections"
-   - `description`: key motion/design behavior
-   - `tags`: array of tags
-   - `sourceInspo`: website or reference source
-   - `component`: the React component
-   - `codeSnippet`: the raw TSX code string
-3. Refresh `http://localhost:3001` — your new component is live, searchable, and ready to copy!
+1. Log the reference URL under one of the 8 website types in the requesting project's `docs/REFERENCE_SITES.md` (keep project-specific takeaways in that project folder).
+2. Capture 3 screenshots (`desktop-1.jpg` at 1440×900, `desktop-2.jpg` scrolled, `phone.jpg` at 390×844) into `public/inspo/<site-slug>/`.
+3. Pair **Cowork's project-neutral Design Analysis** (`What works`, `What to borrow`, `How to do it better`) with **Antigravity's Technical Analysis** (`Stack & delivery`, `Motion & effects`, `Mobile weight & perf`, `Next.js 16 + Vercel fit`).
+4. Add the `ReferenceSite` object in `registry/references.ts` with `ownerCredit` and open a PR/commit to `origin/main` after `npx tsc --noEmit && npm run build`.

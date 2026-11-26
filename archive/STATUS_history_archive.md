@@ -89,3 +89,10 @@
   - Absorbed Cowork's live Vercel deployment report: project successfully deployed live to **`https://web-inspo-bank.vercel.app`**.
   - Verified static production build (`npm run build`) incorporating Cowork's header badge wrapping fix and sidebar model alignment (0 errors).
   - Committed and pushed all updates directly to `origin/main` to trigger Vercel continuous deployment.
+
+### [Antigravity · Gemini 4 Argon] 2026-11-15 15:56
+- **Completed:**
+  - **Absorbed Universal Workflow Sync (6–13 Nov 2026 Pack, Bucket 1 Governance Only):**
+    - Upgraded `.agents/AGENTS.md` and `CLAUDE.md` to the **13 Nov 2026 Hydrogen High vs. XHigh Routing Table** (`Gemini 4 Hydrogen (High)` for ~80% everyday execution/builds, `Gemini 4 Hydrogen (XHigh)` / `Claude Opus 5.5` on the 5 triggers, `Gemini 4 Argon (High)` backup).
+    - Codified Zero Local PC Paths in external deliverables, Single-Path ` ```text ` code blocks, `E1` Explicit UTF-8 without BOM & Pure LF line endings, `>2 GB` `browser_recordings` (>48h) cleanup, and logging absorbed preferences onto `STATUS.md`.
+    - Fixed cross-folder AI staff references inside `CLAUDE.md` (`Maki Zenin` in `AdShield AI`, `Tifa Lockhart [FFVII]` in `Slice of Life Game` / `Game Dev`) while preserving 100% of `Frieren`, port `3001`, and Vercel auto-deploy workflows.
