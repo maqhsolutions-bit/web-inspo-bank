@@ -4,9 +4,18 @@ import React, { useEffect, useMemo, useState } from "react";
 import { Compass, Globe, X } from "lucide-react";
 import Header from "./Header";
 import ReferenceSiteCard from "./ReferenceSiteCard";
+import type { SiteMotionProfile } from "./MotionLibraryClient";
 import { REFERENCE_SITES, WEBSITE_TYPES, type WebsiteType } from "../registry/references";
 
-export default function ReferenceLibraryClient() {
+interface ReferenceLibraryClientProps {
+  motionProfiles?: Record<string, SiteMotionProfile>;
+  elementCounts?: Record<string, number>;
+}
+
+export default function ReferenceLibraryClient({
+  motionProfiles = {},
+  elementCounts = {},
+}: ReferenceLibraryClientProps) {
   const [selectedType, setSelectedType] = useState<"All Websites" | WebsiteType>("All Websites");
   const [searchQuery, setSearchQuery] = useState("");
   const [lightbox, setLightbox] = useState<{ title: string; src: string } | null>(null);
@@ -98,16 +107,16 @@ export default function ReferenceLibraryClient() {
 
           <div className="mt-8 hidden border-t border-zinc-800/80 pt-5 text-xs text-zinc-400 md:block">
             <h3 className="font-mono text-[11px] uppercase tracking-wider text-zinc-300">
-              Inspiration Rule
+              Inspiration & Palette Rule
             </h3>
             <p className="mt-2 leading-relaxed">
-              References are inspiration, not templates. Take the feel, improvise, and optimise—never copy a layout or clone external site assets.
+              References are inspiration, not templates. Study them element by element (a disliked palette never rules out useful interactions). Colours and themes are free—create original cool/neutral palettes and avoid warm bases.
             </p>
           </div>
         </aside>
 
         {/* Main Reference Feed */}
-        <main className="flex-1 space-y-8 p-5 sm:p-8 lg:p-10">
+        <main className="flex-1 min-w-0 space-y-8 p-5 sm:p-8 lg:p-10">
           <div className="flex flex-col gap-2">
             <div className="flex items-center gap-2">
               <Globe className="h-4 w-4 text-emerald-400" />
@@ -115,7 +124,7 @@ export default function ReferenceLibraryClient() {
             </div>
             <p className="max-w-3xl text-xs leading-relaxed text-zinc-400">
               Showing <span className="font-mono text-zinc-200 tabular-nums">{filteredSites.length}</span> of{" "}
-              <span className="font-mono text-zinc-200 tabular-nums">{REFERENCE_SITES.length}</span> reference websites across 8 categories. Each entry pairs Cowork design notes with Antigravity technical notes and internal screenshots (1440×900 desktop & 390×844 phone). Tap any screenshot to inspect full size.
+              <span className="font-mono text-zinc-200 tabular-nums">{REFERENCE_SITES.length}</span> reference websites across 8 categories. Each entry pairs Cowork design notes with Antigravity technical benchmarks, measured motion profiles, and element-level captures.
             </p>
           </div>
 
@@ -125,6 +134,8 @@ export default function ReferenceLibraryClient() {
                 <ReferenceSiteCard
                   key={site.id}
                   site={site}
+                  motionProfile={motionProfiles[site.id]}
+                  elementCount={elementCounts[site.id] || 0}
                   onInspect={(title, src) => setLightbox({ title, src })}
                 />
               ))}
@@ -157,22 +168,21 @@ export default function ReferenceLibraryClient() {
             <h2 className="text-sm font-semibold text-zinc-100">How to add a new reference website</h2>
             <ol className="mt-3 list-decimal space-y-1.5 pl-5 leading-relaxed">
               <li>
-                Record the URL under one of the 8 website types in the active project&apos;s{" "}
+                Log the URL under one of the 8 website types in the active project&apos;s{" "}
                 <code className="font-mono text-zinc-200">docs/REFERENCE_SITES.md</code> with any project-specific takeaways kept in that project.
               </li>
               <li>
-                Capture 3 screenshots (<code className="font-mono text-zinc-200">desktop-1.jpg</code> at 1440×900,{" "}
-                <code className="font-mono text-zinc-200">desktop-2.jpg</code> scrolled, and{" "}
-                <code className="font-mono text-zinc-200">phone.jpg</code> at 390×844) inside{" "}
-                <code className="font-mono text-zinc-200">public/inspo/&lt;site-slug&gt;/</code>.
+                Capture full-page stills (<code className="font-mono text-zinc-200">desktop-1.jpg</code>,{" "}
+                <code className="font-mono text-zinc-200">desktop-2.jpg</code>, <code className="font-mono text-zinc-200">phone.jpg</code>) plus element stills/clips in{" "}
+                <code className="font-mono text-zinc-200">public/inspo/&lt;site-slug&gt;/elements/</code> with <code className="font-mono text-zinc-200">elements.json</code> and <code className="font-mono text-zinc-200">motion_probe.json</code>.
               </li>
               <li>
-                Have Cowork write project-neutral Design Notes (<em className="text-zinc-300">What works / What to borrow / How to do it better</em>) and Antigravity log a Technical Analysis (<em className="text-zinc-300">stack, motion libraries, mobile weight, Next.js fit</em>), then register the entry in{" "}
-                <code className="font-mono text-zinc-200">registry/references.ts</code> and push to <code className="font-mono text-zinc-200">origin/main</code>.
+                Pair Cowork&apos;s project-neutral Design Notes with Antigravity&apos;s Technical Notes per element and site, ingest via{" "}
+                <code className="font-mono text-zinc-200">scripts/ingest_elements.mjs</code>, rebuild, and push to <code className="font-mono text-zinc-200">origin/main</code>.
               </li>
             </ol>
             <p className="mt-5 text-[11px] leading-relaxed text-zinc-500">
-              Internal studio reference archive only (<code className="font-mono">noindex</code> enabled). All reference screenshots remain the property of their respective site owners and are credited above; never clone code or reuse external screenshots/assets on public client or product websites.
+              Internal studio reference archive only (<code className="font-mono">noindex</code> enabled). All reference screenshots and clips remain the property of their respective site owners and are credited above; never clone code, reuse external screenshots/assets, or copy reference palettes on public websites.
             </p>
           </section>
         </main>

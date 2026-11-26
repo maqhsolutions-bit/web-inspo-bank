@@ -1,0 +1,1459 @@
+{
+  "abz-tours": {
+    "siteId": "abz-tours",
+    "siteName": "ABZ Tours",
+    "siteType": "Travel and Property",
+    "siteUrl": "https://abztours.com/",
+    "ownerCredit": "ABZ Tours Sdn Bhd (via Senicode)",
+    "feel": "bright, friendly, sales-led travel",
+    "speed": "medium",
+    "easing": "ease-out",
+    "triggers": "scroll reveals, video reel row, blurred menu overlay",
+    "smoothScroll": false,
+    "note": "Built by Senicode; sales mechanics (seats left, prices, 4 steps) dressed in big landscape photography; motion is light.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.15s",
+          93
+        ],
+        [
+          "0.3s",
+          28
+        ],
+        [
+          "0.5s",
+          16
+        ],
+        [
+          "0.2s",
+          9
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          139
+        ],
+        [
+          "cubic-bezier(0, 0, 0.2, 1)",
+          7
+        ],
+        [
+          "cubic-bezier(0.32, 0.72, 0, 1)",
+          1
+        ]
+      ],
+      "cssAnimations": 27,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Instrument Sans"
+      ]
+    }
+  },
+  "atb": {
+    "siteId": "atb",
+    "siteName": "Akademi Teknikal Bitara (ATB)",
+    "siteType": "Education and Training",
+    "siteUrl": "https://atbitara.com/",
+    "ownerCredit": "Akademi Teknikal Bitara (via Senicode)",
+    "feel": "bold, institutional, red and white",
+    "speed": "medium",
+    "easing": "ease",
+    "triggers": "load fade, logo marquee, scroll reveals",
+    "smoothScroll": false,
+    "note": "Breakdance WordPress; mostly static with a load fade and an accreditation logo strip that moves.",
+    "measured": {
+      "libraries": [
+        "breakdance",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          48
+        ],
+        [
+          "0.15s",
+          31
+        ],
+        [
+          "0.075s",
+          2
+        ],
+        [
+          "0.4s",
+          2
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease-in-out",
+          53
+        ],
+        [
+          "ease",
+          28
+        ],
+        [
+          "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+          2
+        ]
+      ],
+      "cssAnimations": 1,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Poppins",
+        "helvetica",
+        "system-ui",
+        "Arial"
+      ]
+    }
+  },
+  "attio": {
+    "siteId": "attio",
+    "siteName": "Attio",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://attio.com/",
+    "ownerCredit": "Attio Ltd.",
+    "feel": "crisp, technical, light-to-dark story",
+    "speed": "medium; slow ambient loops in dark sections",
+    "easing": "ease-out",
+    "triggers": "load reveal, scroll reveals, ambient canvas loops",
+    "smoothScroll": false,
+    "note": "Page moves from white product UI into dark technical chapters with glowing line art; motion is subtle and continuous.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.2s",
+          160
+        ],
+        [
+          "0.3s",
+          87
+        ],
+        [
+          "0.05s",
+          62
+        ],
+        [
+          "0.15s",
+          56
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.2, 0, 0, 1)",
+          116
+        ],
+        [
+          "cubic-bezier(0, 0, 0, 1)",
+          108
+        ],
+        [
+          "cubic-bezier(0.33, 1, 0.68, 1)",
+          97
+        ]
+      ],
+      "cssAnimations": 17,
+      "canvas": 2,
+      "video": 0,
+      "stickyEls": 6,
+      "fonts": [
+        "inter",
+        "interDisplay"
+      ]
+    }
+  },
+  "bilik-sewa-malaysia": {
+    "siteId": "bilik-sewa-malaysia",
+    "siteName": "Bilik Sewa Malaysia",
+    "siteType": "Travel and Property",
+    "siteUrl": "https://biliksewamalaysia.com/",
+    "ownerCredit": "Bilik Sewa Malaysia (via Senicode)",
+    "feel": "bold, local, sales-led",
+    "speed": "medium",
+    "easing": "ease-out",
+    "triggers": "load fade, floating badges, scroll reveals",
+    "smoothScroll": false,
+    "note": "Built by Senicode with GSAP: a cut-out person with floating benefit badges, search bar overlapping the hero, BM/EN toggle in the top bar.",
+    "measured": {
+      "libraries": [
+        "gsap",
+        "scrollTrigger",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.2s",
+          44
+        ],
+        [
+          "0.25s",
+          19
+        ],
+        [
+          "0.5s",
+          5
+        ],
+        [
+          "1.8s",
+          3
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          71
+        ]
+      ],
+      "cssAnimations": 0,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 1,
+      "fonts": [
+        "Inter",
+        "Plus Jakarta Sans"
+      ]
+    }
+  },
+  "boxcompute": {
+    "siteId": "boxcompute",
+    "siteName": "Boxcompute",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://boxcompute.ai/",
+    "ownerCredit": "BoxCompute",
+    "feel": "friendly, calm, product-first",
+    "speed": "light; mostly static with soft hover states",
+    "easing": "CSS defaults",
+    "triggers": "hover, a rotating testimonial wall",
+    "smoothScroll": false,
+    "note": "Character illustration and real UI cards carry the page; motion is minimal and cheap.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.15s",
+          39
+        ],
+        [
+          "0.25s",
+          7
+        ],
+        [
+          "0.2s",
+          3
+        ],
+        [
+          "0.3s",
+          1
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          48
+        ],
+        [
+          "cubic-bezier(0.16, 1, 0.3, 1)",
+          3
+        ],
+        [
+          "ease-out",
+          1
+        ]
+      ],
+      "cssAnimations": 10,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 1,
+      "fonts": [
+        "Outfit Variable",
+        "Geist Mono Variable"
+      ]
+    }
+  },
+  "framer": {
+    "siteId": "framer",
+    "siteName": "Framer",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://www.framer.com/",
+    "ownerCredit": "Framer B.V.",
+    "feel": "dark, glossy, high-energy showcase",
+    "speed": "fast entrances with spring feel; continuous glow loops",
+    "easing": "spring (Framer Motion)",
+    "triggers": "load, scroll reveals, video and glow loops",
+    "smoothScroll": false,
+    "note": "Built in Framer with Framer Motion: things spring in as you scroll, neon-blue glow around the AI prompt box, showcase tiles pop in as a grid.",
+    "measured": {
+      "libraries": [
+        "framerMotion",
+        "framerSite"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          7
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          6
+        ],
+        [
+          "ease-in-out",
+          1
+        ]
+      ],
+      "cssAnimations": 0,
+      "canvas": 0,
+      "video": 1,
+      "stickyEls": 1,
+      "fonts": [
+        "sans-serif",
+        "Inter Variable",
+        "GT Walsheim Medium",
+        "Stageshow Inter",
+        "Inter"
+      ]
+    }
+  },
+  "glide-marine": {
+    "siteId": "glide-marine",
+    "siteName": "Glide Marine",
+    "siteType": "Corporate and B2B",
+    "siteUrl": "https://glidemarine.com.my/",
+    "ownerCredit": "Glide Marine (via Senicode)",
+    "feel": "industrial, trustworthy, blue",
+    "speed": "medium",
+    "easing": "ease",
+    "triggers": "scroll-pinned product strip, logo carousel",
+    "smoothScroll": false,
+    "note": "GSAP + ScrollTrigger drive a horizontal strip of engine photos as you scroll; the rest is classic corporate.",
+    "measured": {
+      "libraries": [
+        "gsap",
+        "scrollTrigger",
+        "swiper",
+        "breakdance",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          37
+        ],
+        [
+          "0.075s",
+          2
+        ],
+        [
+          "5s",
+          1
+        ],
+        [
+          "0.1s",
+          1
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          25
+        ],
+        [
+          "ease-in-out",
+          13
+        ],
+        [
+          "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+          2
+        ]
+      ],
+      "cssAnimations": 1,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Roboto",
+        "Inter",
+        "Poppins"
+      ]
+    }
+  },
+  "hanees": {
+    "siteId": "hanees",
+    "siteName": "Hanees Hazli",
+    "siteType": "Personal Brand and Freelancer",
+    "siteUrl": "https://hanees.site/",
+    "ownerCredit": "Hanees Hazli",
+    "feel": "calm, polished studio",
+    "speed": "quick UI transitions (150-300 ms), soft scroll reveals",
+    "easing": "ease on UI; cubic-bezier(0.16,1,0.3,1) expo-out on reveals",
+    "triggers": "scroll reveals, hover, one continuous marquee",
+    "smoothScroll": true,
+    "note": "Lightweight motion stack (GSAP + ScrollTrigger + Lenis) on a static site; motion supports the proof, never competes with it.",
+    "measured": {
+      "libraries": [
+        "gsap",
+        "scrollTrigger",
+        "lenis"
+      ],
+      "transitionDurations": [
+        [
+          "0.25s",
+          23
+        ],
+        [
+          "0.3s",
+          21
+        ],
+        [
+          "0.2s",
+          11
+        ],
+        [
+          "0.15s",
+          5
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          51
+        ],
+        [
+          "cubic-bezier(0.16, 1, 0.3, 1)",
+          9
+        ]
+      ],
+      "cssAnimations": 0,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Inter Tight",
+        "Arial"
+      ]
+    }
+  },
+  "kembara-meals": {
+    "siteId": "kembara-meals",
+    "siteName": "Kembara Meals",
+    "siteType": "E-commerce and Sales Pages",
+    "siteUrl": "https://kembarameals.com/",
+    "ownerCredit": "Kembara Meals (via Senicode)",
+    "feel": "adventurous, bold, dark with red",
+    "speed": "medium-fast",
+    "easing": "ease-out",
+    "triggers": "load, scroll reveals, animated world map, carousels",
+    "smoothScroll": false,
+    "note": "Breakdance + GSAP + Swiper; the hero brand title zooms in, a world map lights up with dots, testimonial and video carousels move.",
+    "measured": {
+      "libraries": [
+        "gsap",
+        "scrollTrigger",
+        "swiper",
+        "breakdance",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          44
+        ],
+        [
+          "0.35s",
+          4
+        ],
+        [
+          "0.075s",
+          2
+        ],
+        [
+          "0.1s",
+          2
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          36
+        ],
+        [
+          "ease-in-out",
+          11
+        ],
+        [
+          "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+          2
+        ]
+      ],
+      "cssAnimations": 75,
+      "canvas": 1,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Arial",
+        "Poppins",
+        "Inter",
+        "system-ui"
+      ]
+    }
+  },
+  "kerepek-mastuki": {
+    "siteId": "kerepek-mastuki",
+    "siteName": "Kerepek Mastuki",
+    "siteType": "E-commerce and Sales Pages",
+    "siteUrl": "https://kerepekmastuki.com/",
+    "ownerCredit": "Kerepek Mastuki (via Senicode)",
+    "feel": "loud, local, shop-front",
+    "speed": "fast",
+    "easing": "ease",
+    "triggers": "hero slider, photo strip marquee, carousels",
+    "smoothScroll": false,
+    "note": "WooCommerce + Swiper: poster-style hero slider, a scrolling strip of real shop photos, product grid with ratings.",
+    "measured": {
+      "libraries": [
+        "swiper",
+        "breakdance",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          507
+        ],
+        [
+          "0.1s",
+          68
+        ],
+        [
+          "0.8s",
+          3
+        ],
+        [
+          "0.35s",
+          3
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          492
+        ],
+        [
+          "ease-in-out",
+          84
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          5
+        ]
+      ],
+      "cssAnimations": 3,
+      "canvas": 0,
+      "video": 2,
+      "stickyEls": 0,
+      "fonts": [
+        "system-ui",
+        "Noto Sans Inscriptional Pahlavi",
+        "Inter"
+      ]
+    }
+  },
+  "keris-sakti": {
+    "siteId": "keris-sakti",
+    "siteName": "Keris Sakti Group",
+    "siteType": "Corporate and B2B",
+    "siteUrl": "https://kerissaktigroup.com/",
+    "ownerCredit": "Keris Sakti Group (via Senicode)",
+    "feel": "bold, corporate, high-contrast black and red",
+    "speed": "medium",
+    "easing": "ease",
+    "triggers": "hero slider, 3D product carousel, hover",
+    "smoothScroll": false,
+    "note": "Elementor + Swiper: hero slider with arrows, a coverflow product carousel, otherwise static blocks.",
+    "measured": {
+      "libraries": [
+        "swiper",
+        "elementor",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          72
+        ],
+        [
+          "0.12s",
+          64
+        ],
+        [
+          "0.18s",
+          23
+        ],
+        [
+          "0.25s",
+          7
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          110
+        ],
+        [
+          "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+          68
+        ],
+        [
+          "ease-out",
+          4
+        ]
+      ],
+      "cssAnimations": 0,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Inter"
+      ]
+    }
+  },
+  "linear": {
+    "siteId": "linear",
+    "siteName": "Linear",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://linear.app/",
+    "ownerCredit": "Linear Orbit, Inc.",
+    "feel": "precise, quiet, cinematic dark",
+    "speed": "fast UI (100-200 ms); slow ambient loops",
+    "easing": "custom ease-out curves",
+    "triggers": "load reveals, hover, looping product UI animations",
+    "smoothScroll": false,
+    "note": "Dark product UI shown at full size; hundreds of tiny CSS animations make the UI feel alive without big moves.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.1s",
+          276
+        ],
+        [
+          "0.16s",
+          67
+        ],
+        [
+          "0.7s",
+          30
+        ],
+        [
+          "0.4s",
+          24
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+          301
+        ],
+        [
+          "ease",
+          51
+        ],
+        [
+          "cubic-bezier(0.32, 0.72, 0, 1)",
+          30
+        ]
+      ],
+      "cssAnimations": 594,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Inter Variable",
+        "Berkeley Mono"
+      ]
+    }
+  },
+  "mercury": {
+    "siteId": "mercury",
+    "siteName": "Mercury",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://mercury.com/",
+    "ownerCredit": "Mercury Technologies, Inc.",
+    "feel": "cinematic, calm, premium",
+    "speed": "slow and smooth",
+    "easing": "long ease-in-out",
+    "triggers": "load, scroll reveals, ambient 3D/video loops",
+    "smoothScroll": false,
+    "note": "Photographic hero and soft 3D renders; sections cross-fade between light and dark; nothing snaps.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.3s",
+          121
+        ],
+        [
+          "0.15s",
+          28
+        ],
+        [
+          "0.5s",
+          14
+        ],
+        [
+          "0.2s",
+          6
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0, 0, 0.2, 1)",
+          112
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          51
+        ],
+        [
+          "cubic-bezier(0, 0, 0.6, 1)",
+          11
+        ]
+      ],
+      "cssAnimations": 23,
+      "canvas": 1,
+      "video": 5,
+      "stickyEls": 3,
+      "fonts": [
+        "arcadia",
+        "arcadiaDisplay"
+      ]
+    }
+  },
+  "mewah-tech": {
+    "siteId": "mewah-tech",
+    "siteName": "Mewah Tech (MTSS)",
+    "siteType": "Corporate and B2B",
+    "siteUrl": "https://mewahtech.com/",
+    "ownerCredit": "Mewah Technology Supply & Services (via Senicode)",
+    "feel": "corporate, warm-accented, people-first",
+    "speed": "medium",
+    "easing": "ease",
+    "triggers": "scroll reveals, logo marquee",
+    "smoothScroll": false,
+    "note": "Mostly static WordPress (Breakdance) page; a government-agency logo marquee is the main movement.",
+    "measured": {
+      "libraries": [
+        "breakdance",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          27
+        ],
+        [
+          "0.075s",
+          2
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease-in-out",
+          16
+        ],
+        [
+          "ease",
+          11
+        ],
+        [
+          "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+          2
+        ]
+      ],
+      "cssAnimations": 1,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Inter",
+        "Poppins"
+      ]
+    }
+  },
+  "monday": {
+    "siteId": "monday",
+    "siteName": "monday.com",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://monday.com/",
+    "ownerCredit": "monday.com Ltd.",
+    "feel": "friendly, colourful, busy but organised",
+    "speed": "medium; lots of small moving parts",
+    "easing": "ease-out",
+    "triggers": "load, scroll-scrubbed sections, carousels, hover",
+    "smoothScroll": false,
+    "note": "GSAP + ScrollTrigger, Swiper and Splide; product boards animate rows filling in, avatars and illustrated agents add personality.",
+    "measured": {
+      "libraries": [
+        "gsap",
+        "scrollTrigger",
+        "swiper",
+        "splide"
+      ],
+      "transitionDurations": [
+        [
+          "0.25s",
+          250
+        ],
+        [
+          "0.3s",
+          158
+        ],
+        [
+          "0.4s",
+          126
+        ],
+        [
+          "0.2s",
+          98
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          604
+        ],
+        [
+          "linear",
+          30
+        ],
+        [
+          "ease-in-out",
+          14
+        ]
+      ],
+      "cssAnimations": 10,
+      "canvas": 0,
+      "video": 4,
+      "stickyEls": 7,
+      "fonts": [
+        "Poppins"
+      ]
+    }
+  },
+  "muallim-arif": {
+    "siteId": "muallim-arif",
+    "siteName": "Muallim Arif",
+    "siteType": "Education and Training",
+    "siteUrl": "https://muallimarif.com/",
+    "ownerCredit": "Empayar Muallim Arif (via Senicode)",
+    "feel": "loud, sales-page, purple and yellow",
+    "speed": "fast",
+    "easing": "ease",
+    "triggers": "carousels, accordions, review slider",
+    "smoothScroll": false,
+    "note": "Breakdance + Swiper sales page; motion is mostly sliders and accordion opens.",
+    "measured": {
+      "libraries": [
+        "swiper",
+        "breakdance",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          61
+        ],
+        [
+          "0.2s",
+          7
+        ],
+        [
+          "0.075s",
+          1
+        ],
+        [
+          "0.4s",
+          1
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          43
+        ],
+        [
+          "ease-in-out",
+          29
+        ],
+        [
+          "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+          1
+        ]
+      ],
+      "cssAnimations": 9,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Roboto",
+        "Outfit",
+        "Poetsen One",
+        "system-ui"
+      ]
+    }
+  },
+  "nextplus": {
+    "siteId": "nextplus",
+    "siteName": "Nextplus System",
+    "siteType": "Corporate and B2B",
+    "siteUrl": "https://nextplus.com.my/",
+    "ownerCredit": "Nextplus System (via Senicode)",
+    "feel": "serious, engineered, purple-tech",
+    "speed": "medium",
+    "easing": "ease-out",
+    "triggers": "hero background video, scroll reveals, carousels",
+    "smoothScroll": false,
+    "note": "A real control-room video behind a purple-tinted hero; interactive segmented wheel; content mostly reveals gently.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.3s",
+          1096
+        ],
+        [
+          "0.15s",
+          119
+        ],
+        [
+          "0.5s",
+          38
+        ],
+        [
+          "2s",
+          3
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          1257
+        ]
+      ],
+      "cssAnimations": 13,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Inter",
+        "Sora",
+        "ui-monospace"
+      ]
+    }
+  },
+  "notion": {
+    "siteId": "notion",
+    "siteName": "Notion",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://www.notion.com/",
+    "ownerCredit": "Notion Labs, Inc.",
+    "feel": "clean, friendly, editorial",
+    "speed": "medium; one big hero video, small UI moves",
+    "easing": "ease-out",
+    "triggers": "load (hero video), scroll reveals, hover",
+    "smoothScroll": false,
+    "note": "Mostly still black-on-white page; a single colourful hero video and small illustrated UI pieces carry the life.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.2s",
+          65
+        ],
+        [
+          "0.15s",
+          27
+        ],
+        [
+          "0.02s",
+          22
+        ],
+        [
+          "0.3s",
+          16
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.42, 0, 1, 1)",
+          66
+        ],
+        [
+          "cubic-bezier(0.45, 0, 0.55, 1)",
+          37
+        ],
+        [
+          "cubic-bezier(0, 0, 0.58, 1)",
+          25
+        ]
+      ],
+      "cssAnimations": 47,
+      "canvas": 0,
+      "video": 1,
+      "stickyEls": 6,
+      "fonts": [
+        "Die Grotesk",
+        "NotionInter",
+        "system-ui"
+      ]
+    }
+  },
+  "ramp": {
+    "siteId": "ramp",
+    "siteName": "Ramp",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://ramp.com/",
+    "ownerCredit": "Ramp Business Corporation",
+    "feel": "sharp, confident, product-heavy",
+    "speed": "fast UI transitions, short reveals",
+    "easing": "ease-out",
+    "triggers": "load (card drop), scroll reveals, hover",
+    "smoothScroll": false,
+    "note": "Mostly static, high-contrast layouts; motion is short and functional (card drops into the hero, UI panels fade in).",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.3s",
+          47
+        ],
+        [
+          "0.4s",
+          22
+        ],
+        [
+          "0.15s",
+          12
+        ],
+        [
+          "0.24s",
+          9
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          50
+        ],
+        [
+          "ease",
+          22
+        ],
+        [
+          "cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+          11
+        ]
+      ],
+      "cssAnimations": 0,
+      "canvas": 9,
+      "video": 3,
+      "stickyEls": 1,
+      "fonts": [
+        "Lausanne"
+      ]
+    }
+  },
+  "senicode": {
+    "siteId": "senicode",
+    "siteName": "Senicode Solutions",
+    "siteType": "Web Studio",
+    "siteUrl": "https://senicode.com/",
+    "ownerCredit": "Senicode Solutions Sdn Bhd",
+    "feel": "confident agency, deep navy with teal accents",
+    "speed": "medium",
+    "easing": "ease-out",
+    "triggers": "load (rotating headline), scroll reveals, carousels, click ripple",
+    "smoothScroll": false,
+    "note": "Laravel + Vite build; motion is purposeful: a rotating second line in the hero, a 3D-tilted strip of client sites, cards rising on scroll.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.3s",
+          53
+        ],
+        [
+          "0.15s",
+          50
+        ],
+        [
+          "0.5s",
+          22
+        ],
+        [
+          "0.7s",
+          2
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          125
+        ],
+        [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          2
+        ]
+      ],
+      "cssAnimations": 1,
+      "canvas": 1,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Outfit"
+      ]
+    }
+  },
+  "stripe": {
+    "siteId": "stripe",
+    "siteName": "Stripe",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://stripe.com/",
+    "ownerCredit": "Stripe, Inc.",
+    "feel": "premium, confident, colourful gradients on white",
+    "speed": "medium; long, smooth gradient and line animations",
+    "easing": "smooth ease-in-out",
+    "triggers": "load, scroll reveals, ambient loops on canvases",
+    "smoothScroll": false,
+    "note": "Big animated gradient ribbon and data-viz loops give a sense of scale; UI stays still and readable.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.3s",
+          521
+        ],
+        [
+          "0.8s",
+          58
+        ],
+        [
+          "0.15s",
+          47
+        ],
+        [
+          "0.5s",
+          31
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.25, 1, 0.5, 1)",
+          522
+        ],
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          58
+        ],
+        [
+          "linear",
+          51
+        ]
+      ],
+      "cssAnimations": 15,
+      "canvas": 12,
+      "video": 0,
+      "stickyEls": 1,
+      "fonts": [
+        "sohne-var"
+      ]
+    }
+  },
+  "voyserra": {
+    "siteId": "voyserra",
+    "siteName": "Voyserra Vacation",
+    "siteType": "Travel and Property",
+    "siteUrl": "https://voyserra.com.my/",
+    "ownerCredit": "Voyserra Vacation (via Senicode)",
+    "feel": "aspirational, clean, travel",
+    "speed": "medium",
+    "easing": "ease-out",
+    "triggers": "scroll reveals, filter tabs, testimonial slider",
+    "smoothScroll": false,
+    "note": "Built by Senicode (Laravel + Vite); a framed cinematic hero, filterable package grid and an accordion FAQ; light motion.",
+    "measured": {
+      "libraries": [],
+      "transitionDurations": [
+        [
+          "0.15s",
+          87
+        ],
+        [
+          "0.3s",
+          48
+        ],
+        [
+          "0.5s",
+          17
+        ],
+        [
+          "0.2s",
+          5
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          157
+        ]
+      ],
+      "cssAnimations": 1,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Open Sans",
+        "Urbanist"
+      ]
+    }
+  },
+  "vrs": {
+    "siteId": "vrs",
+    "siteName": "VR Solutions (VRS)",
+    "siteType": "Corporate and B2B",
+    "siteUrl": "https://vrs.com.my/",
+    "ownerCredit": "VR Solutions (via Senicode)",
+    "feel": "cinematic, technical, dark",
+    "speed": "slow ambient",
+    "easing": "ease-in-out",
+    "triggers": "load, ambient particle wave, scroll reveals",
+    "smoothScroll": false,
+    "note": "A particle wave canvas behind the hero sets the tone; the rest is still, precise and dark.",
+    "measured": {
+      "libraries": [
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          61
+        ],
+        [
+          "0.2s",
+          25
+        ],
+        [
+          "0.9s",
+          16
+        ],
+        [
+          "1.2s",
+          3
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          73
+        ],
+        [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          37
+        ]
+      ],
+      "cssAnimations": 7,
+      "canvas": 1,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Manrope",
+        "IBM Plex Mono"
+      ]
+    }
+  },
+  "webflow": {
+    "siteId": "webflow",
+    "siteName": "Webflow",
+    "siteType": "SaaS and Software",
+    "siteUrl": "https://webflow.com/",
+    "ownerCredit": "Webflow, Inc.",
+    "feel": "bold, energetic, editorial",
+    "speed": "medium-fast",
+    "easing": "ease-out",
+    "triggers": "load, scroll reveals, carousels, 3D card fan",
+    "smoothScroll": false,
+    "note": "Uses GSAP + ScrollTrigger and Three.js; bold blue, confident type, and showcase sections that fan and tilt.",
+    "measured": {
+      "libraries": [
+        "gsap",
+        "scrollTrigger",
+        "swiper",
+        "three"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          305
+        ],
+        [
+          "0.45s",
+          169
+        ],
+        [
+          "0.15s",
+          54
+        ],
+        [
+          "0.2s",
+          33
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+          349
+        ],
+        [
+          "cubic-bezier(0.645, 0.045, 0.355, 1)",
+          157
+        ],
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          49
+        ]
+      ],
+      "cssAnimations": 22,
+      "canvas": 0,
+      "video": 7,
+      "stickyEls": 1,
+      "fonts": [
+        "WF Visual Sans Variable"
+      ]
+    }
+  },
+  "wsh-law": {
+    "siteId": "wsh-law",
+    "siteName": "Wan Shahrizal, Hari & Co",
+    "siteType": "Corporate and B2B",
+    "siteUrl": "https://wshlaw.my/",
+    "ownerCredit": "Wan Shahrizal, Hari & Co (via Senicode)",
+    "feel": "serious, premium, dark plum",
+    "speed": "slow, dignified",
+    "easing": "ease",
+    "triggers": "page load fade, carousel",
+    "smoothScroll": false,
+    "note": "GSAP present; motion is restrained (load fade, sliding practice cards) to match a law firm's tone.",
+    "measured": {
+      "libraries": [
+        "gsap",
+        "scrollTrigger",
+        "swiper",
+        "breakdance",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          34
+        ],
+        [
+          "0.075s",
+          2
+        ],
+        [
+          "0.2s",
+          2
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          26
+        ],
+        [
+          "ease-in-out",
+          10
+        ],
+        [
+          "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+          2
+        ]
+      ],
+      "cssAnimations": 0,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Inter"
+      ]
+    }
+  },
+  "zk-racing": {
+    "siteId": "zk-racing",
+    "siteName": "ZK Racing",
+    "siteType": "Sports and Racing",
+    "siteUrl": "https://zkracing.com.my/",
+    "ownerCredit": "ZK Racing (via Senicode)",
+    "feel": "loud, sporty, red and white",
+    "speed": "medium",
+    "easing": "ease",
+    "triggers": "hero slider, hover",
+    "smoothScroll": false,
+    "note": "Breakdance + Swiper; the energy comes from photography and diagonal shapes, not motion.",
+    "measured": {
+      "libraries": [
+        "swiper",
+        "breakdance",
+        "wordpress"
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          71
+        ],
+        [
+          "0.075s",
+          1
+        ],
+        [
+          "0.1s",
+          1
+        ]
+      ],
+      "transitionEasings": [
+        [
+          "ease",
+          41
+        ],
+        [
+          "ease-in-out",
+          30
+        ],
+        [
+          "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+          1
+        ]
+      ],
+      "cssAnimations": 0,
+      "canvas": 0,
+      "video": 0,
+      "stickyEls": 0,
+      "fonts": [
+        "Ubuntu",
+        "Rajdhani",
+        "-apple-system"
+      ]
+    }
+  }
+}

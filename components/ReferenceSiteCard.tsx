@@ -1,15 +1,24 @@
 "use client";
 
+import Link from "next/link";
 import React from "react";
-import { ArrowUpRight } from "lucide-react";
+import { Activity, ArrowUpRight, Layers } from "lucide-react";
 import type { ReferenceSite } from "../registry/references";
+import type { SiteMotionProfile } from "./MotionLibraryClient";
 
 interface ReferenceSiteCardProps {
   site: ReferenceSite;
+  motionProfile?: SiteMotionProfile;
+  elementCount?: number;
   onInspect: (title: string, src: string) => void;
 }
 
-export default function ReferenceSiteCard({ site, onInspect }: ReferenceSiteCardProps) {
+export default function ReferenceSiteCard({
+  site,
+  motionProfile,
+  elementCount = 0,
+  onInspect,
+}: ReferenceSiteCardProps) {
   const frames: { label: string; src?: string; kind: "desktop" | "phone" }[] = [
     { label: "Desktop 1 · 1440×900", src: site.screenshots.desktop1, kind: "desktop" },
     { label: "Desktop 2 · Scrolled", src: site.screenshots.desktop2, kind: "desktop" },
@@ -29,19 +38,19 @@ export default function ReferenceSiteCard({ site, onInspect }: ReferenceSiteCard
       <div className="flex flex-col gap-2 px-5 py-5 sm:flex-row sm:items-start sm:justify-between sm:px-6">
         <div className="min-w-0">
           <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1 text-xs font-mono text-zinc-400">
-            <span className="text-emerald-400 font-semibold">{site.type}</span>
+            <span className="font-semibold text-emerald-400">{site.type}</span>
             <span aria-hidden="true">·</span>
             <span>Credit: {site.ownerCredit}</span>
             {site.favorite ? (
               <>
                 <span aria-hidden="true">·</span>
-                <span className="text-amber-300 font-semibold">Target look & feel</span>
+                <span className="font-semibold text-sky-400">Target look & feel</span>
               </>
             ) : null}
             {site.captureStatus === "partial" ? (
               <>
                 <span aria-hidden="true">·</span>
-                <span className="text-amber-400">Partial capture</span>
+                <span className="text-cyan-400">Partial capture</span>
               </>
             ) : site.captureStatus === "unavailable" ? (
               <>
@@ -63,12 +72,12 @@ export default function ReferenceSiteCard({ site, onInspect }: ReferenceSiteCard
             </a>
           </h3>
 
-          <div className="mt-0.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-mono text-zinc-500 break-all">
+          <div className="mt-0.5 flex flex-wrap items-center gap-x-4 gap-y-1 break-all text-xs font-mono text-zinc-500">
             <a
               href={site.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-zinc-300 underline-offset-4 hover:underline"
+              className="underline-offset-4 hover:text-zinc-300 hover:underline"
             >
               {site.url}
             </a>
@@ -77,7 +86,7 @@ export default function ReferenceSiteCard({ site, onInspect }: ReferenceSiteCard
                 href={site.portfolioUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-emerald-400/90 hover:text-emerald-300 underline-offset-4 hover:underline"
+                className="text-emerald-400/90 underline-offset-4 hover:text-emerald-300 hover:underline"
               >
                 Portfolio index ({site.portfolioUrl})
               </a>
@@ -85,8 +94,30 @@ export default function ReferenceSiteCard({ site, onInspect }: ReferenceSiteCard
           </div>
         </div>
 
-        <div className="shrink-0 text-xs font-mono text-zinc-500 tabular-nums">
-          Added {site.addedDate}
+        <div className="flex flex-col items-start gap-1.5 sm:items-end">
+          <span className="shrink-0 font-mono text-xs text-zinc-500 tabular-nums">
+            Added {site.addedDate}
+          </span>
+          {elementCount > 0 ? (
+            <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
+              <Link
+                href={`/?layer=captured&site=${encodeURIComponent(site.id)}`}
+                className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300"
+              >
+                <Layers className="h-3.5 w-3.5" />
+                <span>{elementCount} elements</span>
+              </Link>
+              {motionProfile ? (
+                <Link
+                  href={`/motion?site=${encodeURIComponent(site.id)}`}
+                  className="inline-flex items-center gap-1 text-sky-400 hover:text-sky-300"
+                >
+                  <Activity className="h-3.5 w-3.5" />
+                  <span>Motion profile</span>
+                </Link>
+              ) : null}
+            </div>
+          ) : null}
         </div>
       </div>
 
@@ -114,7 +145,7 @@ export default function ReferenceSiteCard({ site, onInspect }: ReferenceSiteCard
                           className="h-full w-full object-cover object-top"
                         />
                       </div>
-                      <span className="block border-t border-zinc-800/80 px-2.5 py-1.5 text-[11px] font-mono text-zinc-400 group-hover:text-zinc-200">
+                      <span className="block border-t border-zinc-800/80 px-2.5 py-1.5 font-mono text-[11px] text-zinc-400 group-hover:text-zinc-200">
                         {frame.label}
                       </span>
                     </button>
@@ -130,15 +161,45 @@ export default function ReferenceSiteCard({ site, onInspect }: ReferenceSiteCard
         )}
 
         {hasAnyScreenshot && site.statusNote ? (
-          <p className="mt-3 text-xs text-amber-300/90">{site.statusNote}</p>
+          <p className="mt-3 text-xs text-sky-400">{site.statusNote}</p>
         ) : null}
       </div>
 
+      {/* Measured Motion Profile Summary (When Captured) */}
+      {motionProfile ? (
+        <div className="border-t border-zinc-800/80 bg-zinc-900/35 px-5 py-3.5 text-xs sm:px-6">
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <span className="font-mono text-[11px] uppercase tracking-wider text-sky-400">
+              Measured Motion Profile
+            </span>
+            <Link
+              href={`/motion?site=${encodeURIComponent(site.id)}`}
+              className="font-mono text-[11px] text-emerald-400 hover:text-emerald-300"
+            >
+              Open full motion profile →
+            </Link>
+          </div>
+          <p className="mt-1 text-zinc-300">
+            {motionProfile.feel} · Smooth scroll: {motionProfile.smoothScroll ? "Lenis" : "Native"} ·{" "}
+            Libs:{" "}
+            {motionProfile.measured.libraries.length > 0
+              ? motionProfile.measured.libraries.join(", ")
+              : "CSS / vanilla JS"}
+            {motionProfile.measured.transitionDurations[0]
+              ? ` · Base transition: ${motionProfile.measured.transitionDurations[0][0]}`
+              : ""}
+            {motionProfile.measured.fonts.length > 0
+              ? ` · Fonts: ${motionProfile.measured.fonts.slice(0, 3).join(", ")}`
+              : ""}
+          </p>
+        </div>
+      ) : null}
+
       {/* Bottom Grid: Side-by-Side Design Analysis (Cowork) + Technical Analysis (Antigravity) */}
-      <div className="grid grid-cols-1 border-t border-zinc-800/80 divide-y divide-zinc-800/80 lg:grid-cols-2 lg:divide-x lg:divide-y-0">
+      <div className="grid grid-cols-1 divide-y divide-zinc-800/80 border-t border-zinc-800/80 lg:grid-cols-2 lg:divide-x lg:divide-y-0">
         {/* Left: Design Analysis */}
         <section aria-label={`${site.name} design analysis`} className="p-5 sm:p-6">
-          <h4 className="text-xs font-mono uppercase tracking-wider text-zinc-400">
+          <h4 className="font-mono text-xs uppercase tracking-wider text-zinc-400">
             Design Analysis · Cowork (Opus 5.5)
           </h4>
           <dl className="mt-3 space-y-2.5 text-xs leading-relaxed">
@@ -159,7 +220,7 @@ export default function ReferenceSiteCard({ site, onInspect }: ReferenceSiteCard
 
         {/* Right: Technical Analysis */}
         <section aria-label={`${site.name} technical analysis`} className="p-5 sm:p-6">
-          <h4 className="text-xs font-mono uppercase tracking-wider text-zinc-400">
+          <h4 className="font-mono text-xs uppercase tracking-wider text-zinc-400">
             Technical Analysis · Antigravity (Neon)
           </h4>
           <dl className="mt-3 space-y-2.5 text-xs leading-relaxed">

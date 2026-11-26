@@ -1,102 +1,38 @@
-"use client";
+import fs from "node:fs";
+import path from "node:path";
+import React, { Suspense } from "react";
+import ComponentsStudioClient from "../components/ComponentsStudioClient";
+import type { CapturedElementRecord } from "../components/CapturedElementCard";
 
-import React, { useMemo, useState } from "react";
-import Header from "../components/Header";
-import Sidebar from "../components/Sidebar";
-import ComponentCard from "../components/ComponentCard";
-import { REGISTRY } from "../registry/components";
-import { Layers, Sparkles } from "lucide-react";
+function loadElementsData(): {
+  reviewed: CapturedElementRecord[];
+  rawCount: number;
+} {
+  const reviewedPath = path.join(process.cwd(), "data", "elements-reviewed.json");
+  const rawPath = path.join(process.cwd(), "public", "inspo", "raw-clips.json");
+
+  const reviewed: CapturedElementRecord[] = fs.existsSync(reviewedPath)
+    ? JSON.parse(fs.readFileSync(reviewedPath, "utf8"))
+    : [];
+  const raw: unknown[] = fs.existsSync(rawPath)
+    ? JSON.parse(fs.readFileSync(rawPath, "utf8"))
+    : [];
+
+  return { reviewed, rawCount: raw.length };
+}
 
 export default function HomePage() {
-  const [selectedCategory, setSelectedCategory] = useState<string>("All Elements");
-  const [searchQuery, setSearchQuery] = useState<string>("");
-  const [viewport, setViewport] = useState<"desktop" | "tablet" | "mobile">("desktop");
-
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = { "All Elements": REGISTRY.length };
-    for (const item of REGISTRY) {
-      counts[item.category] = (counts[item.category] || 0) + 1;
-    }
-    return counts;
-  }, []);
-
-  const filteredComponents = useMemo(() => {
-    return REGISTRY.filter((item) => {
-      const matchesCategory =
-        selectedCategory === "All Elements" || item.category === selectedCategory;
-
-      const q = searchQuery.toLowerCase().trim();
-      const matchesSearch =
-        !q ||
-        item.title.toLowerCase().includes(q) ||
-        item.description.toLowerCase().includes(q) ||
-        item.sourceInspo.toLowerCase().includes(q) ||
-        item.tags.some((tag) => tag.toLowerCase().includes(q));
-
-      return matchesCategory && matchesSearch;
-    });
-  }, [selectedCategory, searchQuery]);
+  const { reviewed, rawCount } = loadElementsData();
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#09090b]">
-      <Header
-        searchQuery={searchQuery}
-        setSearchQuery={setSearchQuery}
-        viewport={viewport}
-        setViewport={setViewport}
-        totalCount={REGISTRY.length}
-        activeSection="components"
-        showViewportControls={true}
-        searchPlaceholder="Search components or tags..."
-      />
-
-      <div className="flex-1 flex flex-col md:flex-row">
-        <Sidebar
-          selectedCategory={selectedCategory}
-          setSelectedCategory={setSelectedCategory}
-          categoryCounts={categoryCounts}
-        />
-
-        <main className="flex-1 p-6 sm:p-8 lg:p-10 space-y-8 overflow-y-auto">
-          <div className="flex flex-col gap-1">
-            <div className="flex items-center gap-2">
-              <Sparkles className="h-4 w-4 text-emerald-400" />
-              <h2 className="text-xl font-bold tracking-tight text-zinc-100">
-                {selectedCategory}
-              </h2>
-            </div>
-            <p className="text-xs text-zinc-400">
-              Showing {filteredComponents.length} living components. Interactive patterns ready to drop into any Next.js + Tailwind project.
-            </p>
-          </div>
-
-          {filteredComponents.length > 0 ? (
-            <div className="space-y-8">
-              {filteredComponents.map((item) => (
-                <ComponentCard key={item.id} item={item} viewport={viewport} />
-              ))}
-            </div>
-          ) : (
-            <div className="flex flex-col items-center justify-center rounded-3xl border border-dashed border-zinc-800 p-16 text-center">
-              <Layers className="h-10 w-10 text-zinc-600 mb-3" />
-              <h3 className="text-sm font-semibold text-zinc-300">No components match your search</h3>
-              <p className="mt-1 text-xs text-zinc-500 max-w-sm">
-                Try searching for another keyword or switch category filters.
-              </p>
-              <button
-                type="button"
-                onClick={() => {
-                  setSearchQuery("");
-                  setSelectedCategory("All Elements");
-                }}
-                className="mt-4 min-h-[44px] rounded-xl border border-zinc-700 bg-zinc-900 px-4 py-2 text-xs font-semibold text-zinc-200 hover:border-emerald-500/50 active:scale-[0.98]"
-              >
-                Reset Filters
-              </button>
-            </div>
-          )}
-        </main>
-      </div>
-    </div>
+    <Suspense
+      fallback={
+        <div className="min-h-screen bg-[#09090b] p-8 font-mono text-xs text-zinc-400">
+          Loading UI Components Studio...
+        </div>
+      }
+    >
+      <ComponentsStudioClient capturedElements={reviewed} rawClipsCount={rawCount} />
+    </Suspense>
   );
 }
