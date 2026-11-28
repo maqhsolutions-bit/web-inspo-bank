@@ -31,8 +31,9 @@ http://localhost:3001/references
    - **Motion Pattern Recipes:** Duration, easing curve, stagger, trigger, mobile weight budget, and reduced-motion fallbacks across 15 patterns (`registry/motionPatterns.ts`).
    - **Captured Motion Clips & Site Profiles (`data/motion-profiles.json`):** Reviewed clips paired with per-site feel, easing, smooth scroll usage, libraries, and measured DOM timings.
 
-3. **Shared Website Reference Library (`/references`):**
-   - Covers **28 websites** sorted across all **8 website types** with internal screenshots, site motion profiles, and side-by-side Design + Technical analyses (`X-Robots-Tag: noindex, nofollow`, owner-credited, zero site cloning or palette copying).
+3. **Shared Website Reference Library (`/references` & `/references/monday/pages`):**
+   - Covers **28 websites** sorted across all **8 website types** with internal screenshots, site motion profiles, opt-in **Template Mode** (`Use as inspiration` vs `Use as template` + `"Make It Ours"` checklist), and side-by-side Design + Technical analyses (`X-Robots-Tag: noindex, nofollow`, owner-credited, zero site cloning or palette copying).
+   - Dedicated **`/references/monday/pages`** view houses `monday.com`'s **56 captured subpages** across **11 template families** and **510 ordered sections**, filterable into `/` (`UI Components`).
 
 ---
 

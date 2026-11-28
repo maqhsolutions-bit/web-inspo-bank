@@ -1,20 +1,27 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
-import { Compass, Globe, X } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, Compass, FileStack, Globe, X } from "lucide-react";
 import Header from "./Header";
-import ReferenceSiteCard from "./ReferenceSiteCard";
+import ReferenceSiteCard, { type SiteTemplateConfig } from "./ReferenceSiteCard";
 import type { SiteMotionProfile } from "./MotionLibraryClient";
 import { REFERENCE_SITES, WEBSITE_TYPES, type WebsiteType } from "../registry/references";
 
 interface ReferenceLibraryClientProps {
   motionProfiles?: Record<string, SiteMotionProfile>;
   elementCounts?: Record<string, number>;
+  siteTemplates?: Record<string, SiteTemplateConfig>;
+  templateChecklist?: string[];
+  subpageCounts?: Record<string, number>;
 }
 
 export default function ReferenceLibraryClient({
   motionProfiles = {},
   elementCounts = {},
+  siteTemplates = {},
+  templateChecklist = [],
+  subpageCounts = {},
 }: ReferenceLibraryClientProps) {
   const [selectedType, setSelectedType] = useState<"All Websites" | WebsiteType>("All Websites");
   const [searchQuery, setSearchQuery] = useState("");
@@ -107,25 +114,38 @@ export default function ReferenceLibraryClient({
 
           <div className="mt-8 hidden border-t border-zinc-800/80 pt-5 text-xs text-zinc-400 md:block">
             <h3 className="font-mono text-[11px] uppercase tracking-wider text-zinc-300">
-              Inspiration & Palette Rule
+              Inspiration & Template Modes
             </h3>
             <p className="mt-2 leading-relaxed">
-              References are inspiration, not templates. Study them element by element (a disliked palette never rules out useful interactions). Colours and themes are free—create original cool/neutral palettes and avoid warm bases.
+              Default stays element-by-element inspiration. When explicitly chosen per card, Template Mode maps ordered structure onto fresh copy, domain artwork, and an original cool or neutral palette (never copy reference palettes or warm bases).
             </p>
           </div>
         </aside>
 
         {/* Main Reference Feed */}
         <main className="flex-1 min-w-0 space-y-8 p-5 sm:p-8 lg:p-10">
-          <div className="flex flex-col gap-2">
-            <div className="flex items-center gap-2">
-              <Globe className="h-4 w-4 text-emerald-400" />
-              <h2 className="text-xl font-bold tracking-tight text-zinc-100">{selectedType}</h2>
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div className="flex flex-col gap-2">
+              <div className="flex items-center gap-2">
+                <Globe className="h-4 w-4 text-emerald-400" />
+                <h2 className="text-xl font-bold tracking-tight text-zinc-100">{selectedType}</h2>
+              </div>
+              <p className="max-w-3xl text-xs leading-relaxed text-zinc-400">
+                Showing <span className="font-mono text-zinc-200 tabular-nums">{filteredSites.length}</span> of{" "}
+                <span className="font-mono text-zinc-200 tabular-nums">{REFERENCE_SITES.length}</span> reference websites across 8 categories. Each entry pairs Cowork design notes with Antigravity technical benchmarks, measured motion profiles, and element-level or template-mode captures.
+              </p>
             </div>
-            <p className="max-w-3xl text-xs leading-relaxed text-zinc-400">
-              Showing <span className="font-mono text-zinc-200 tabular-nums">{filteredSites.length}</span> of{" "}
-              <span className="font-mono text-zinc-200 tabular-nums">{REFERENCE_SITES.length}</span> reference websites across 8 categories. Each entry pairs Cowork design notes with Antigravity technical benchmarks, measured motion profiles, and element-level captures.
-            </p>
+
+            {(subpageCounts.monday || 0) > 0 ? (
+              <Link
+                href="/references/monday/pages"
+                className="inline-flex min-h-[42px] shrink-0 items-center gap-2 rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-2 font-mono text-xs font-medium text-cyan-300 transition-colors hover:border-cyan-400/60 hover:text-cyan-200 active:scale-[0.98]"
+              >
+                <FileStack className="h-3.5 w-3.5 text-cyan-400" />
+                <span>monday.com Pages ({subpageCounts.monday} subpages)</span>
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </Link>
+            ) : null}
           </div>
 
           {filteredSites.length > 0 ? (
@@ -136,6 +156,9 @@ export default function ReferenceLibraryClient({
                   site={site}
                   motionProfile={motionProfiles[site.id]}
                   elementCount={elementCounts[site.id] || 0}
+                  templateConfig={siteTemplates[site.id]}
+                  templateChecklist={templateChecklist}
+                  subpageCount={subpageCounts[site.id] || 0}
                   onInspect={(title, src) => setLightbox({ title, src })}
                 />
               ))}

@@ -18,11 +18,15 @@ export interface CapturedElementRecord {
   label: string;
   device: "desktop" | "phone" | string;
   file: string;
+  clipFile?: string;
   kind: "image" | "video" | string;
   style: string[];
   design_note: string;
   tech_note: string;
   recaptured?: boolean;
+  sourcePageSlug?: string;
+  sourcePageTitle?: string;
+  sourcePageFamily?: string;
   motion?: {
     pattern: string;
     trigger?: string;
@@ -45,6 +49,9 @@ export default function CapturedElementCard({
   showUiCategoryLink = false,
 }: CapturedElementCardProps) {
   const isVideo = item.kind === "video";
+  const pageContextSubtitle = item.sourcePageSlug
+    ? ` · /${item.sourcePageSlug}`
+    : "";
 
   return (
     <article className="flex flex-col overflow-hidden rounded-2xl border border-zinc-800/90 bg-zinc-950/70 transition-colors hover:border-zinc-700/80">
@@ -56,10 +63,21 @@ export default function CapturedElementCard({
             <span aria-hidden="true">·</span>
             <Link
               href={`/references#${item.siteId}`}
-              className="text-zinc-200 hover:text-emerald-400 underline-offset-4 hover:underline"
+              className="text-zinc-200 underline-offset-4 hover:text-emerald-400 hover:underline"
             >
               {item.siteName}
             </Link>
+            {item.sourcePageSlug ? (
+              <>
+                <span aria-hidden="true">·</span>
+                <Link
+                  href={`/references/monday/pages?page=${encodeURIComponent(item.sourcePageSlug)}`}
+                  className="text-cyan-400 underline-offset-4 hover:text-cyan-300 hover:underline"
+                >
+                  /{item.sourcePageSlug}
+                </Link>
+              </>
+            ) : null}
             <span aria-hidden="true">·</span>
             <span className="text-sky-400">
               {item.device === "phone" ? "Phone 390px" : "Desktop 1440px"}
@@ -75,53 +93,60 @@ export default function CapturedElementCard({
         </h3>
         <p className="mt-0.5 text-[11px] font-mono text-zinc-500">
           Credit: {item.ownerCredit} · {item.siteType}
+          {item.sourcePageFamily ? ` · ${item.sourcePageFamily}` : ""}
         </p>
       </div>
 
       {/* Media Preview Container */}
-      <button
-        type="button"
-        onClick={() =>
-          onInspect({
-            title: `${item.siteName} — ${item.label}`,
-            subtitle: `${item.category} · ${item.device === "phone" ? "390px" : "1440px"} · Credit: ${item.ownerCredit}`,
-            src: item.file,
-            kind: isVideo ? "video" : "image",
-          })
-        }
-        aria-label={`Inspect ${item.siteName} ${item.label}`}
-        className="group relative flex h-52 w-full items-center justify-center overflow-hidden bg-zinc-950 p-2 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
-      >
-        {isVideo ? (
-          <video
-            src={item.file}
-            muted
-            loop
-            playsInline
-            preload="none"
-            onMouseEnter={(e) => {
-              e.currentTarget.play().catch(() => {});
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.pause();
-            }}
-            className="h-full w-full rounded object-contain bg-black"
-          />
-        ) : (
-          <img
-            src={item.file}
-            alt={`${item.siteName} ${item.label}`}
-            loading="lazy"
-            className="h-full w-full rounded object-contain bg-black"
-          />
-        )}
+      <div className="group relative flex h-52 w-full items-center justify-center overflow-hidden bg-zinc-950 p-2">
+        <button
+          type="button"
+          onClick={() =>
+            onInspect({
+              title: `${item.siteName}${pageContextSubtitle} — ${item.label}`,
+              subtitle: `${item.category} · ${item.device === "phone" ? "390px" : "1440px"} · Credit: ${item.ownerCredit}`,
+              src: item.file,
+              kind: isVideo ? "video" : "image",
+            })
+          }
+          aria-label={`Inspect ${item.siteName} ${item.label}`}
+          className="flex h-full w-full items-center justify-center text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+        >
+          {isVideo ? (
+            <video
+              src={item.file}
+              muted
+              loop
+              playsInline
+              preload="none"
+              onMouseEnter={(e) => {
+                e.currentTarget.play().catch(() => {});
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.pause();
+              }}
+              className="h-full w-full rounded bg-black object-contain"
+            />
+          ) : (
+            <img
+              src={item.file}
+              alt={`${item.siteName} ${item.label}`}
+              loading="lazy"
+              className="h-full w-full rounded bg-black object-contain"
+            />
+          )}
+        </button>
 
         <div className="pointer-events-none absolute bottom-2 right-2 flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-950/90 px-2 py-1 text-[11px] font-mono text-zinc-300">
-          {isVideo ? <Film className="h-3 w-3 text-sky-400" /> : <ImageIcon className="h-3 w-3 text-emerald-400" />}
+          {isVideo ? (
+            <Film className="h-3 w-3 text-sky-400" />
+          ) : (
+            <ImageIcon className="h-3 w-3 text-emerald-400" />
+          )}
           <span>{isVideo ? "Play clip" : "Zoom"}</span>
           <Maximize2 className="h-3 w-3 text-zinc-500" />
         </div>
-      </button>
+      </div>
 
       {/* Motion Recipe Strip (When Present) */}
       {item.motion && item.motion.pattern !== "unreviewed" ? (
@@ -137,12 +162,23 @@ export default function CapturedElementCard({
 
       {/* Dual Notes: Design (Cowork) & Technical (Antigravity) */}
       <div className="flex-1 space-y-2.5 border-t border-zinc-800/80 p-4 text-xs leading-relaxed">
-        <div>
-          <p className="font-mono text-[11px] uppercase tracking-wider text-zinc-400">
-            Design note · Cowork
-          </p>
-          <p className="mt-0.5 text-zinc-300">{item.design_note}</p>
-        </div>
+        {item.design_note ? (
+          <div>
+            <p className="font-mono text-[11px] uppercase tracking-wider text-zinc-400">
+              Design note · Cowork
+            </p>
+            <p className="mt-0.5 text-zinc-300">{item.design_note}</p>
+          </div>
+        ) : (
+          <div>
+            <p className="font-mono text-[11px] uppercase tracking-wider text-zinc-500">
+              Page context
+            </p>
+            <p className="mt-0.5 text-zinc-400">
+              Section from {item.sourcePageTitle || item.siteName} ({item.sourcePageFamily || item.category}).
+            </p>
+          </div>
+        )}
         <div>
           <p className="font-mono text-[11px] uppercase tracking-wider text-emerald-400">
             Technical note · Antigravity
@@ -162,6 +198,23 @@ export default function CapturedElementCard({
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
+          {item.clipFile ? (
+            <button
+              type="button"
+              onClick={() =>
+                onInspect({
+                  title: `${item.siteName}${pageContextSubtitle} — ${item.label} (clip)`,
+                  subtitle: `${item.category} · Hover/enter-view recording · Credit: ${item.ownerCredit}`,
+                  src: item.clipFile!,
+                  kind: "video",
+                })
+              }
+              className="inline-flex items-center gap-1 text-sky-400 hover:text-sky-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+            >
+              <Film className="h-3 w-3" />
+              <span>Clip</span>
+            </button>
+          ) : null}
           {showUiCategoryLink && item.uiCategory ? (
             <Link
               href={`/?layer=captured&category=${encodeURIComponent(item.uiCategory)}`}
@@ -178,13 +231,23 @@ export default function CapturedElementCard({
               Motion pattern
             </Link>
           ) : null}
-          <Link
-            href={`/references#${item.siteId}`}
-            className="inline-flex items-center gap-0.5 text-emerald-400 hover:text-emerald-300"
-          >
-            <span>Site</span>
-            <ArrowUpRight className="h-3 w-3" />
-          </Link>
+          {item.sourcePageSlug ? (
+            <Link
+              href={`/references/monday/pages?page=${encodeURIComponent(item.sourcePageSlug)}`}
+              className="inline-flex items-center gap-0.5 text-cyan-400 hover:text-cyan-300"
+            >
+              <span>Page</span>
+              <ArrowUpRight className="h-3 w-3" />
+            </Link>
+          ) : (
+            <Link
+              href={`/references#${item.siteId}`}
+              className="inline-flex items-center gap-0.5 text-emerald-400 hover:text-emerald-300"
+            >
+              <span>Site</span>
+              <ArrowUpRight className="h-3 w-3" />
+            </Link>
+          )}
         </div>
       </div>
     </article>

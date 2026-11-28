@@ -1,0 +1,3367 @@
+{
+  "_checklist": [
+    "Re-palette strictly onto an original cool or neutral design system (never copy the reference palette or introduce warm bases).",
+    "Author fresh domain copy, custom vector graphics, and real photography (never reuse captured screenshots or site assets).",
+    "Adapt section ordering and interactive mechanisms cleanly into Server Components plus lean React leaf islands instead of cloning DOM structure.",
+    "Preserve responsiveness rules on mobile (<768px): stack multi-column grids, convert sticky choreography cleanly, and gate hover feedback behind pointer fine checks."
+  ],
+  "sites": {
+    "monday": {
+      "siteId": "monday",
+      "siteName": "monday.com",
+      "summary": "Multi-page template architecture spans 11 distinct page families across 56 live subpages.",
+      "families": [
+        {
+          "id": "monday-homepage",
+          "name": "Homepage & Flagship Aliases",
+          "pageCount": 3,
+          "recommendedWhen": "Primary front door introducing multi-product workspaces with interactive role tabs and enterprise social proof.",
+          "representativeSlug": "home",
+          "representativeTitle": "The AI Workspace for People & Agents | monday.com",
+          "representativeUrl": "https://monday.com/",
+          "samplePages": [
+            {
+              "slug": "home",
+              "title": "The AI Workspace for People & Agents | monday.com",
+              "family": "Homepage",
+              "sectionsCount": 11
+            },
+            {
+              "slug": "ai",
+              "title": "The AI Workspace for People & Agents | monday.com",
+              "family": "Homepage (alias)",
+              "sectionsCount": 11
+            },
+            {
+              "slug": "work-management",
+              "title": "The AI Workspace for People & Agents | monday.com",
+              "family": "Homepage (alias)",
+              "sectionsCount": 11
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Split hero: chips + live board",
+              "category": "Hero Sections",
+              "note": "Headline left, selectable department chips, CTA; product board right with agent avatar overlay.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "home"
+            },
+            {
+              "order": 2,
+              "title": "Fortune 500 logo row",
+              "category": "Logo Strips and Marquees",
+              "note": "Plain grey logos, one line.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Logo%20Strips%20and%20Marquees",
+              "pageSlug": "home"
+            },
+            {
+              "order": 3,
+              "title": "Pill tabs over an agents board",
+              "category": "Tabs and Toggles",
+              "note": "Pill tab bar centred; left copy with blue \"Done.\" word; board with agent activity side panel.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Tabs%20and%20Toggles",
+              "pageSlug": "home"
+            },
+            {
+              "order": 4,
+              "title": "Agent carousel with accordion list",
+              "category": "Carousels and Sliders",
+              "note": "Grey stage; list of agent groups left (+ icons), 3D character cards slide right with dots.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Carousels%20and%20Sliders",
+              "pageSlug": "home"
+            },
+            {
+              "order": 5,
+              "title": "\"Work in context\" with line-art figure",
+              "category": "Sections",
+              "note": "Oversized headline, floating mini cards (Integrations, Dashboards, Docs) around a hand-drawn figure.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "home"
+            },
+            {
+              "order": 6,
+              "title": "\"Full control\" 6-up feature grid",
+              "category": "Cards",
+              "note": "Grey band; icon + bold title + text in a 3x2 grid, no card borders.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "home"
+            },
+            {
+              "order": 7,
+              "title": "Huge-type statement + stacked product cards",
+              "category": "Sections",
+              "note": "Giant three-line headline left; two grey cards each pairing copy with a product mock (bring your own agent, use your AI tools).",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "home"
+            },
+            {
+              "order": 8,
+              "title": "\"Let work flow\": inline-avatar headline + flow diagram",
+              "category": "Sections",
+              "note": "Centred kicker, huge headline, sentence with inline avatar pills, branching workflow nodes animate.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "home"
+            },
+            {
+              "order": 9,
+              "title": "Case-study carousel",
+              "category": "Testimonials and Reviews",
+              "note": "Dark quote card with photo + pastel stat card (25%), arrows bottom right.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Testimonials%20and%20Reviews",
+              "pageSlug": "home"
+            },
+            {
+              "order": 10,
+              "title": "Trust bento",
+              "category": "Cards",
+              "note": "Three cards: security badges, \"3x Gartner Leader\", \"346% ROI Forrester\".",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "home"
+            },
+            {
+              "order": 11,
+              "title": "Closing headline + dual CTA",
+              "category": "CTA Bands",
+              "note": "Huge \"Built for people and agents\", solid + outline pills.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=CTA%20Bands",
+              "pageSlug": "home"
+            }
+          ]
+        },
+        {
+          "id": "monday-department-v2",
+          "name": "Department Pages v2 (Centred Hero)",
+          "pageCount": 3,
+          "recommendedWhen": "Functional/vertical buyer landing pages needing structured hero, solution tabs, accordion workflow, integrations, and governance trust.",
+          "representativeSlug": "it",
+          "representativeTitle": "Deliver exceptional IT at scale with AI agents | monday.com",
+          "representativeUrl": "https://monday.com/w/departments/it",
+          "samplePages": [
+            {
+              "slug": "it",
+              "title": "Deliver exceptional IT at scale with AI agents | monday.com",
+              "family": "Department page v2 (centred hero, gradient word)",
+              "sectionsCount": 10
+            },
+            {
+              "slug": "hr",
+              "title": "Find the right hire with AI agents | monday.com",
+              "family": "Department page v2 (centred hero, gradient word)",
+              "sectionsCount": 10
+            },
+            {
+              "slug": "legal",
+              "title": "Legal at scale with AI agents | monday.com",
+              "family": "Department page v2 (centred hero, gradient word)",
+              "sectionsCount": 10
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Centred hero with gradient phrase + product panel",
+              "category": "Hero Sections",
+              "note": "Two-line headline, second half in a blue-violet gradient; tiny note under CTA; logos; wide pastel panel with prompt card, board and character.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "it"
+            },
+            {
+              "order": 2,
+              "title": "Character card row",
+              "category": "Carousels and Sliders",
+              "note": "Square cards with 3D characters, name + plus button; row bleeds off both edges.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Carousels%20and%20Sliders",
+              "pageSlug": "it"
+            },
+            {
+              "order": 3,
+              "title": "Underline tabs over a lavender panel",
+              "category": "Tabs and Toggles",
+              "note": "Text tabs with underline; panel with copy + CTA left and a purple product mock right.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Tabs%20and%20Toggles",
+              "pageSlug": "it"
+            },
+            {
+              "order": 4,
+              "title": "Accordion + mock",
+              "category": "FAQ and Accordions",
+              "note": "Heading + CTA top; accordion cards left, purple mock right.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=FAQ%20and%20Accordions",
+              "pageSlug": "it"
+            },
+            {
+              "order": 5,
+              "title": "Integrations grid with 200+ tile",
+              "category": "Cards",
+              "note": "Ruled grid of logo + name tiles; last tile shows \"200+ via API, MCP & native connectors\".",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "it"
+            },
+            {
+              "order": 6,
+              "title": "Case-study cards",
+              "category": "Testimonials and Reviews",
+              "note": "Pastel quote card (gradient headline) + photo cards with big stat (40%, 25%).",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Testimonials%20and%20Reviews",
+              "pageSlug": "it"
+            },
+            {
+              "order": 7,
+              "title": "G2 badge row",
+              "category": "Stats and Counters",
+              "note": "Star rating line + seven G2 badges, CTA.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Stats%20and%20Counters",
+              "pageSlug": "it"
+            },
+            {
+              "order": 8,
+              "title": "Control & governance 2x2 grid",
+              "category": "Cards",
+              "note": "Copy + CTA + security badges left; four outlined cards with line icons right.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "it"
+            },
+            {
+              "order": 9,
+              "title": "FAQ accordion",
+              "category": "FAQ and Accordions",
+              "note": "Bold questions, chevrons.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=FAQ%20and%20Accordions",
+              "pageSlug": "it"
+            },
+            {
+              "order": 10,
+              "title": "Closing headline + avatar row",
+              "category": "CTA Bands",
+              "note": "Huge centred headline, CTA, overlapping circle avatars of people and 3D characters.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=CTA%20Bands",
+              "pageSlug": "it"
+            }
+          ]
+        },
+        {
+          "id": "monday-department-agent",
+          "name": "Department Pages (Agent Era)",
+          "pageCount": 2,
+          "recommendedWhen": "Deep workflow-led landing pages combining agent card sliders, scroll-lit stages, and role-specific proof.",
+          "representativeSlug": "pmo",
+          "representativeTitle": "AI for Project Management | PMO Software | monday.com",
+          "representativeUrl": "https://monday.com/departments/pmo",
+          "samplePages": [
+            {
+              "slug": "pmo",
+              "title": "AI for Project Management | PMO Software | monday.com",
+              "family": "Department page (agent era, light-weight type)",
+              "sectionsCount": 17
+            },
+            {
+              "slug": "marketing",
+              "title": "Marketing Department & AI Agents | monday.com",
+              "family": "Department page (agent era, light-weight type)",
+              "sectionsCount": 13
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Light-weight split hero",
+              "category": "Hero Sections",
+              "note": "Huge thin headline left (5 lines), small grey text, black pill CTA; product board right with agent comment.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 2,
+              "title": "Logo row",
+              "category": "Logo Strips and Marquees",
+              "note": "\"Trusted by 250,000+\" + logos.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Logo%20Strips%20and%20Marquees",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 3,
+              "title": "Two-column intro + CTA",
+              "category": "Sections",
+              "note": "Headline left, small text + black pill right.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 4,
+              "title": "Agent cards carousel",
+              "category": "Carousels and Sliders",
+              "note": "Wide cards: copy + chips left, 3D character + mini UI right; prev/next arrows below.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Carousels%20and%20Sliders",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 5,
+              "title": "Centred statement",
+              "category": "Sections",
+              "note": "Large thin two-line heading + small subline.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 6,
+              "title": "Person photo collage with floating role chips",
+              "category": "Image and Video Galleries",
+              "note": "Centred portrait; coloured role pills (Legal, Designer, Developer) and cursors float around.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Image%20and%20Video%20Galleries",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 7,
+              "title": "6-up feature icons",
+              "category": "Cards",
+              "note": "Small purple line icons, bold title, grey text; no boxes.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 8,
+              "title": "Cream band with scrolling stage list",
+              "category": "Sections",
+              "note": "Copy left; right column of stage names that light up one by one as you scroll (others faded).",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 9,
+              "title": "Prompt-box showcase",
+              "category": "Sections",
+              "note": "Centred headline; a single chat-style prompt card (\"monday vibe\") with cursor.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 10,
+              "title": "Accordion + product mock",
+              "category": "FAQ and Accordions",
+              "note": "Three rounded accordion rows left, board mock right.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=FAQ%20and%20Accordions",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 11,
+              "title": "Customer photo strip",
+              "category": "Image and Video Galleries",
+              "note": "One wide quote photo card + three narrow photo cards that expand; pill CTA.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Image%20and%20Video%20Galleries",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 12,
+              "title": "Black \"customer zero\" band",
+              "category": "CTA Bands",
+              "note": "Rounded black card, white headline, white pill.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=CTA%20Bands",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 13,
+              "title": "Analyst badges pair",
+              "category": "Cards",
+              "note": "Two grey cards: Gartner, G2 badge row.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "pmo"
+            },
+            {
+              "order": 14,
+              "title": "Black guardrails band",
+              "category": "Sections",
+              "note": "Four ruled rows (Transparency, Accountability, Control, Security) + lavender mock card.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "pmo"
+            }
+          ]
+        },
+        {
+          "id": "monday-feature-ai",
+          "name": "Feature Pages (AI & Workflows)",
+          "pageCount": 7,
+          "recommendedWhen": "Focused single-capability pages centered around interactive product sandboxes, capability cards, and tight FAQ.",
+          "representativeSlug": "agents",
+          "representativeTitle": "Free AI Agent Builder : Build your Agents with AI | monday.com",
+          "representativeUrl": "https://monday.com/w/agents",
+          "samplePages": [
+            {
+              "slug": "agents",
+              "title": "Free AI Agent Builder : Build your Agents with AI | monday.com",
+              "family": "Feature page (AI)",
+              "sectionsCount": 7
+            },
+            {
+              "slug": "dashboards",
+              "title": "monday.com | Dashboards & Reporting",
+              "family": "Feature page (AI)",
+              "sectionsCount": 9
+            },
+            {
+              "slug": "integrations",
+              "title": "monday.com | Integrations",
+              "family": "Feature page (directory flavour)",
+              "sectionsCount": 8
+            },
+            {
+              "slug": "sidekick",
+              "title": "monday sidekick | Your Built-In AI Assistant for Work",
+              "family": "Feature page (AI)",
+              "sectionsCount": 8
+            },
+            {
+              "slug": "notetaker",
+              "title": "Monday AI Note Taker: Capture your meetings with AI",
+              "family": "Feature page (AI)",
+              "sectionsCount": 7
+            },
+            {
+              "slug": "vibe",
+              "title": "Vibe Coding Platform - Build AI Apps with No Code | monday.com",
+              "family": "Feature page (AI, minimal)",
+              "sectionsCount": 6
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Hero with fanned agent cards",
+              "category": "Hero Sections",
+              "note": "Centred copy; overlapping tall coloured cards with 3D characters, centre card raised with details; arrows.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "agents"
+            },
+            {
+              "order": 2,
+              "title": "Black and grey product cards",
+              "category": "Cards",
+              "note": "Large rounded cards: copy + pill left, UI with character right.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "agents"
+            },
+            {
+              "order": 3,
+              "title": "Numbered step cards",
+              "category": "Cards",
+              "note": "\"01 | Describe what you need\" style labels on pale blue cards with UI.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "agents"
+            },
+            {
+              "order": 4,
+              "title": "Black capabilities band with vertical tabs",
+              "category": "Tabs and Toggles",
+              "note": "Pink active tab card, grey inactive rows; line-art character in radar rings.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Tabs%20and%20Toggles",
+              "pageSlug": "agents"
+            },
+            {
+              "order": 5,
+              "title": "Trust row",
+              "category": "Sections",
+              "note": "Heading + text left, three labelled paragraphs right, badges.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "agents"
+            },
+            {
+              "order": 6,
+              "title": "Closing with single avatar",
+              "category": "CTA Bands",
+              "note": "Sub-logo, headline, pill, round portrait.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=CTA%20Bands",
+              "pageSlug": "agents"
+            },
+            {
+              "order": 7,
+              "title": "FAQ",
+              "category": "FAQ and Accordions",
+              "note": "Ruled rows.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=FAQ%20and%20Accordions",
+              "pageSlug": "agents"
+            }
+          ]
+        },
+        {
+          "id": "monday-product-subbrand",
+          "name": "Product Sub-brand Pages",
+          "pageCount": 5,
+          "recommendedWhen": "Full suite / standalone vertical product lines with multi-stage stacking cards, revenue/service tabs, and deep proof.",
+          "representativeSlug": "crm",
+          "representativeTitle": "AI CRM Software | monday CRM - Revenue Execution Platform",
+          "representativeUrl": "https://monday.com/crm",
+          "samplePages": [
+            {
+              "slug": "crm",
+              "title": "AI CRM Software | monday CRM - Revenue Execution Platform",
+              "family": "Product page (monday CRM, newer)",
+              "sectionsCount": 20
+            },
+            {
+              "slug": "sales",
+              "title": "AI-First CRM | monday CRM - Close More Deals Faster",
+              "family": "Product page (monday CRM, own sub-brand)",
+              "sectionsCount": 18
+            },
+            {
+              "slug": "dev",
+              "title": "monday dev | Agile software management",
+              "family": "Product page (monday dev sub-brand, green)",
+              "sectionsCount": 15
+            },
+            {
+              "slug": "service",
+              "title": "monday service | AI Service Management Platform",
+              "family": "Product page (monday service sub-brand)",
+              "sectionsCount": 13
+            },
+            {
+              "slug": "campaigns",
+              "title": "AI Email Campaigns: Automate, Segment & Drive Revenue",
+              "family": "Product page (CRM add-on)",
+              "sectionsCount": 11
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Gradient-text hero + icon tiles + board",
+              "category": "Hero Sections",
+              "note": "Adapt the hero sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 2,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 3,
+              "title": "Stacking colour cards",
+              "category": "Sections",
+              "note": "Cards stick and stack as you scroll: blue, blue, green, yellow.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 4,
+              "title": "Agent character row",
+              "category": "Carousels and Sliders",
+              "note": "Adapt the carousels and sliders layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Carousels%20and%20Sliders",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 5,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 6,
+              "title": "Black line-art context band",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 7,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 8,
+              "title": "Pill tabs for revenue stages",
+              "category": "Tabs and Toggles",
+              "note": "Adapt the tabs and toggles layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Tabs%20and%20Toggles",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 9,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 10,
+              "title": "Quote + stat cards",
+              "category": "Testimonials and Reviews",
+              "note": "Adapt the testimonials and reviews layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Testimonials%20and%20Reviews",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 11,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 12,
+              "title": "Pale blue trust card grid",
+              "category": "Cards",
+              "note": "Adapt the cards layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 13,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "crm"
+            },
+            {
+              "order": 14,
+              "title": "Blue demo form card",
+              "category": "Forms and Inputs",
+              "note": "Adapt the forms and inputs layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Forms%20and%20Inputs",
+              "pageSlug": "crm"
+            }
+          ]
+        },
+        {
+          "id": "monday-audiences",
+          "name": "Audience Pages (Enterprise & Verticals)",
+          "pageCount": 4,
+          "recommendedWhen": "Buyer-segment pages tailored by organization scale or team budget with governance, ROI proof, and sales intake.",
+          "representativeSlug": "enterprise",
+          "representativeTitle": "monday.com for Enterprise | monday.com",
+          "representativeUrl": "https://monday.com/w/enterprise",
+          "samplePages": [
+            {
+              "slug": "enterprise",
+              "title": "monday.com for Enterprise | monday.com",
+              "family": "Audience page (enterprise)",
+              "sectionsCount": 12
+            },
+            {
+              "slug": "smb",
+              "title": "The Work OS for small to medium businesses | monday.com",
+              "family": "Legacy audience page",
+              "sectionsCount": 13
+            },
+            {
+              "slug": "frontier",
+              "title": "monday Frontier",
+              "family": "Audience page (premium services)",
+              "sectionsCount": 7
+            },
+            {
+              "slug": "nonprofits",
+              "title": "The AI Work Platform for Nonprofits: Get 10 Free Seats | monday.com",
+              "family": "Audience page",
+              "sectionsCount": 7
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Hero with 3 pastel entry cards",
+              "category": "Hero Sections",
+              "note": "Sub-nav (Overview, Solutions, Security) above.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 2,
+              "title": "Alternating ruled lists + mocks",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 3,
+              "title": "Selected-row accordion with stat",
+              "category": "FAQ and Accordions",
+              "note": "Adapt the faq and accordions layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=FAQ%20and%20Accordions",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 4,
+              "title": "Three analyst cards",
+              "category": "Cards",
+              "note": "Adapt the cards layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 5,
+              "title": "4 tall colour tiles",
+              "category": "Cards",
+              "note": "HR, Design, Projects, Sales with product logo.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 6,
+              "title": "Two security cards with mocks",
+              "category": "Cards",
+              "note": "Adapt the cards layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 7,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 8,
+              "title": "Expert services for lasting success",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 9,
+              "title": "Violet ebook teaser",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 10,
+              "title": "Our customer reviews speak for themselves",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 11,
+              "title": "Contact sales form on lavender",
+              "category": "Forms and Inputs",
+              "note": "Copy, logos and quote left; white form card right.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Forms%20and%20Inputs",
+              "pageSlug": "enterprise"
+            },
+            {
+              "order": 12,
+              "title": "Split FAQ",
+              "category": "FAQ and Accordions",
+              "note": "Adapt the faq and accordions layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=FAQ%20and%20Accordions",
+              "pageSlug": "enterprise"
+            }
+          ]
+        },
+        {
+          "id": "monday-industries",
+          "name": "Industry Pages",
+          "pageCount": 3,
+          "recommendedWhen": "Sector-specific landing pages anchoring industry vocabulary, compliance badges, and customer outcomes.",
+          "representativeSlug": "retail",
+          "representativeTitle": "monday.com for Retail",
+          "representativeUrl": "https://monday.com/w/industries/retail",
+          "samplePages": [
+            {
+              "slug": "retail",
+              "title": "monday.com for Retail",
+              "family": "Industry page",
+              "sectionsCount": 7
+            },
+            {
+              "slug": "media",
+              "title": "monday.com For Media & Entertainment",
+              "family": "Industry page (older)",
+              "sectionsCount": 9
+            },
+            {
+              "slug": "public-sector",
+              "title": "monday.com for the public sector",
+              "family": "Industry page",
+              "sectionsCount": 6
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Centred hero over collage",
+              "category": "Hero Sections",
+              "note": "Adapt the hero sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "retail"
+            },
+            {
+              "order": 2,
+              "title": "6 small capability tiles",
+              "category": "Cards",
+              "note": "One tile inverted black.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "retail"
+            },
+            {
+              "order": 3,
+              "title": "Chapter: label + heading + tabs + panel",
+              "category": "Tabs and Toggles",
+              "note": "Repeats for each retail function.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Tabs%20and%20Toggles",
+              "pageSlug": "retail"
+            },
+            {
+              "order": 4,
+              "title": "Your central system for store execution",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "retail"
+            },
+            {
+              "order": 5,
+              "title": "Plan, expand, and refresh your property",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "retail"
+            },
+            {
+              "order": 6,
+              "title": "Two photo + UI cards with captions",
+              "category": "Image and Video Galleries",
+              "note": "Adapt the image and video galleries layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Image%20and%20Video%20Galleries",
+              "pageSlug": "retail"
+            },
+            {
+              "order": 7,
+              "title": "Launch products, from concept to pricing",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "retail"
+            }
+          ]
+        },
+        {
+          "id": "monday-comparison-pricing",
+          "name": "Comparison & Pricing",
+          "pageCount": 2,
+          "recommendedWhen": "High-intent commercial decision pages with multi-tier toggles, head-to-head feature matrices, and demo intake.",
+          "representativeSlug": "pricing",
+          "representativeTitle": "monday.com pricing and plans",
+          "representativeUrl": "https://monday.com/pricing",
+          "samplePages": [
+            {
+              "slug": "pricing",
+              "title": "monday.com pricing and plans",
+              "family": "Pricing page",
+              "sectionsCount": 8
+            },
+            {
+              "slug": "alternative",
+              "title": "monday.com Alternatives & Comparisons",
+              "family": "Comparison page",
+              "sectionsCount": 10
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Centred pricing headline",
+              "category": "Hero Sections",
+              "note": "Adapt the hero sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "pricing"
+            },
+            {
+              "order": 2,
+              "title": "Five-plan table with seat picker and billing toggle",
+              "category": "Pricing Tables",
+              "note": "Highlighted plan has a dark cap label; AI credits shown as a small card inside each plan.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Pricing%20Tables",
+              "pageSlug": "pricing"
+            },
+            {
+              "order": 3,
+              "title": "Product pricing accordions",
+              "category": "FAQ and Accordions",
+              "note": "One row per sub-product with coloured icon and +.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=FAQ%20and%20Accordions",
+              "pageSlug": "pricing"
+            },
+            {
+              "order": 4,
+              "title": "Logo grid",
+              "category": "Logo Strips and Marquees",
+              "note": "Adapt the logo strips and marquees layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Logo%20Strips%20and%20Marquees",
+              "pageSlug": "pricing"
+            },
+            {
+              "order": 5,
+              "title": "Quote form with proof",
+              "category": "Forms and Inputs",
+              "note": "Ticked benefits, stat card, white form.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Forms%20and%20Inputs",
+              "pageSlug": "pricing"
+            },
+            {
+              "order": 6,
+              "title": "Case-study carousel",
+              "category": "Testimonials and Reviews",
+              "note": "Adapt the testimonials and reviews layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Testimonials%20and%20Reviews",
+              "pageSlug": "pricing"
+            },
+            {
+              "order": 7,
+              "title": "Pricing FAQ",
+              "category": "FAQ and Accordions",
+              "note": "Adapt the faq and accordions layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=FAQ%20and%20Accordions",
+              "pageSlug": "pricing"
+            },
+            {
+              "order": 8,
+              "title": "Closing CTA",
+              "category": "CTA Bands",
+              "note": "Adapt the cta bands layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=CTA%20Bands",
+              "pageSlug": "pricing"
+            }
+          ]
+        },
+        {
+          "id": "monday-directories",
+          "name": "Directories, Hubs & Marketplace",
+          "pageCount": 5,
+          "recommendedWhen": "Filterable catalog pages (templates, stories, integrations, FAQs) organized around fast category scanning.",
+          "representativeSlug": "ai-template-center",
+          "representativeTitle": "AI Templates: Use a template or build your own | monday.com",
+          "representativeUrl": "https://monday.com/w/ai-template-center/agent",
+          "samplePages": [
+            {
+              "slug": "ai-template-center",
+              "title": "AI Templates: Use a template or build your own | monday.com",
+              "family": "Directory (templates)",
+              "sectionsCount": 4
+            },
+            {
+              "slug": "ai-templates",
+              "title": "AI Templates: Use a template or build your own | monday.com",
+              "family": "Directory (templates)",
+              "sectionsCount": 4
+            },
+            {
+              "slug": "templates",
+              "title": "Customizable templates to get your team started in minutes",
+              "family": "Directory (templates, older)",
+              "sectionsCount": 4
+            },
+            {
+              "slug": "customer-stories",
+              "title": "Customer stories | monday.com",
+              "family": "Directory (stories)",
+              "sectionsCount": 3
+            },
+            {
+              "slug": "faqs",
+              "title": "monday.com FAQs | Platform, Pricing, Security, AI & Product Questions",
+              "family": "FAQ hub",
+              "sectionsCount": 3
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Search hero with category pills",
+              "category": "Hero Sections",
+              "note": "Adapt the hero sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "ai-template-center"
+            },
+            {
+              "order": 2,
+              "title": "Trending template cards",
+              "category": "Carousels and Sliders",
+              "note": "Adapt the carousels and sliders layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Carousels%20and%20Sliders",
+              "pageSlug": "ai-template-center"
+            },
+            {
+              "order": 3,
+              "title": "Agent template grid",
+              "category": "Cards",
+              "note": "Adapt the cards layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "ai-template-center"
+            },
+            {
+              "order": 4,
+              "title": "Gradient \"build it\" closing",
+              "category": "CTA Bands",
+              "note": "Adapt the cta bands layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=CTA%20Bands",
+              "pageSlug": "ai-template-center"
+            }
+          ]
+        },
+        {
+          "id": "monday-technical-trust",
+          "name": "Technical & Trust Pages (Dark)",
+          "pageCount": 3,
+          "recommendedWhen": "Developer, security, and infrastructure architecture pages on crisp dark contrast bands with API/spec clarity.",
+          "representativeSlug": "mondaydb",
+          "representativeTitle": "mondayDB – A brand new data architecture",
+          "representativeUrl": "https://monday.com/w/mondaydb",
+          "samplePages": [
+            {
+              "slug": "mondaydb",
+              "title": "mondayDB – A brand new data architecture",
+              "family": "Technical page (dark)",
+              "sectionsCount": 8
+            },
+            {
+              "slug": "mcp",
+              "title": "monday MCP: Connect AI assistants to your account",
+              "family": "Technical page (dark)",
+              "sectionsCount": 8
+            },
+            {
+              "slug": "ai-trust-center",
+              "title": "AI trust center",
+              "family": "Trust page (dark, text-led)",
+              "sectionsCount": 3
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Dark hero with dot globe",
+              "category": "Hero Sections",
+              "note": "Adapt the hero sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "mondaydb"
+            },
+            {
+              "order": 2,
+              "title": "Faded large statement",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "mondaydb"
+            },
+            {
+              "order": 3,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "mondaydb"
+            },
+            {
+              "order": 4,
+              "title": "Dark stat tile grid",
+              "category": "Stats and Counters",
+              "note": "Big numbers with tiny charts in outlined tiles.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Stats%20and%20Counters",
+              "pageSlug": "mondaydb"
+            },
+            {
+              "order": 5,
+              "title": "Numbered sticky list 01–05",
+              "category": "Sections",
+              "note": "Number, pill label, heading, text; one per row as you scroll.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "mondaydb"
+            },
+            {
+              "order": 6,
+              "title": "4 dark trust cards",
+              "category": "Cards",
+              "note": "Adapt the cards layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "mondaydb"
+            },
+            {
+              "order": 7,
+              "title": "Run work from one live business foundation",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "mondaydb"
+            },
+            {
+              "order": 8,
+              "title": "Marquee text with inline avatars",
+              "category": "CTA Bands",
+              "note": "Adapt the cta bands layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=CTA%20Bands",
+              "pageSlug": "mondaydb"
+            }
+          ]
+        },
+        {
+          "id": "monday-editorial-company",
+          "name": "Legacy Features, Editorial & Company",
+          "pageCount": 16,
+          "recommendedWhen": "Specialized editorial hubs, partner programmes, changelogs, ESG reports, and legacy feature explainers.",
+          "representativeSlug": "about",
+          "representativeTitle": "Our Story - monday.com",
+          "representativeUrl": "https://monday.com/p/about/",
+          "samplePages": [
+            {
+              "slug": "about",
+              "title": "Our Story - monday.com",
+              "family": "About page",
+              "sectionsCount": 10
+            },
+            {
+              "slug": "whats-new",
+              "title": "What's New - monday.com Product Updates",
+              "family": "Changelog page",
+              "sectionsCount": 50
+            },
+            {
+              "slug": "careers",
+              "title": "Join monday.com | Shape how the world works",
+              "family": "Careers page",
+              "sectionsCount": 18
+            },
+            {
+              "slug": "kanban",
+              "title": "Agile Software Development | monday.com",
+              "family": "Legacy feature page",
+              "sectionsCount": 12
+            },
+            {
+              "slug": "operations",
+              "title": "Operations Management Software | monday.com",
+              "family": "Legacy product/feature page",
+              "sectionsCount": 12
+            },
+            {
+              "slug": "app-developers",
+              "title": "Develop apps & agents on monday.com’s marketplace",
+              "family": "Programme page",
+              "sectionsCount": 11
+            }
+          ],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Split intro with gradient word",
+              "category": "Hero Sections",
+              "note": "Adapt the hero sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "about"
+            },
+            {
+              "order": 2,
+              "title": "Full-bleed photo with huge headline",
+              "category": "Hero Sections",
+              "note": "Adapt the hero sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Hero%20Sections",
+              "pageSlug": "about"
+            },
+            {
+              "order": 3,
+              "title": "Section",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "about"
+            },
+            {
+              "order": 4,
+              "title": "Story timeline cards",
+              "category": "Carousels and Sliders",
+              "note": "Adapt the carousels and sliders layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Carousels%20and%20Sliders",
+              "pageSlug": "about"
+            },
+            {
+              "order": 5,
+              "title": "Violet numbers card with counters",
+              "category": "Stats and Counters",
+              "note": "Adapt the stats and counters layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Stats%20and%20Counters",
+              "pageSlug": "about"
+            },
+            {
+              "order": 6,
+              "title": "Values tiles",
+              "category": "Cards",
+              "note": "Adapt the cards layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "about"
+            },
+            {
+              "order": 7,
+              "title": "Together we can impact how teams work across the globe",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "about"
+            },
+            {
+              "order": 8,
+              "title": "Round-image link cards",
+              "category": "Cards",
+              "note": "Adapt the cards layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Cards",
+              "pageSlug": "about"
+            },
+            {
+              "order": 9,
+              "title": "Let’s get social",
+              "category": "Sections",
+              "note": "Adapt the sections layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=Sections",
+              "pageSlug": "about"
+            },
+            {
+              "order": 10,
+              "title": "Violet closing band with photo",
+              "category": "CTA Bands",
+              "note": "Adapt the cta bands layout using original domain data and neutral visual hierarchy.",
+              "href": "/?layer=captured&site=monday&includeSubpages=1&category=CTA%20Bands",
+              "pageSlug": "about"
+            }
+          ]
+        }
+      ]
+    },
+    "linear": {
+      "siteId": "linear",
+      "siteName": "Linear",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "linear-homepage",
+          "name": "Linear Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Lead with the real product interface big and razor-sharp above/near the fold, paired with two-tone statement headings.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Statement headline over full product UI",
+              "category": "Hero Sections",
+              "note": "Calm left-aligned headline and a short line, then the real app UI as a huge dark screenshot fading into the background.",
+              "href": "/?layer=captured&site=linear&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Thin dark nav, single pill CTA",
+              "category": "Navbars",
+              "note": "Tiny text links, log in, one white pill 'Sign up'; nearly invisible until needed.",
+              "href": "/?layer=captured&site=linear&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Feature chapter: title left, text right, UI below",
+              "category": "Sections",
+              "note": "Each chapter repeats one layout: small title left, short paragraph right, a large live UI piece underneath.",
+              "href": "/?layer=captured&site=linear&category=Sections"
+            },
+            {
+              "order": 4,
+              "title": "Planning chapter with timeline UI",
+              "category": "Sections",
+              "note": "Same chapter layout showing a roadmap timeline.",
+              "href": "/?layer=captured&site=linear&category=Sections"
+            },
+            {
+              "order": 5,
+              "title": "AI chapter",
+              "category": "Sections",
+              "note": "Same layout; agent cards in the UI.",
+              "href": "/?layer=captured&site=linear&category=Sections"
+            },
+            {
+              "order": 6,
+              "title": "Code review chapter",
+              "category": "Sections",
+              "note": "Diff view UI in the same chapter frame.",
+              "href": "/?layer=captured&site=linear&category=Sections"
+            },
+            {
+              "order": 7,
+              "title": "Quote cards, one in loud colour",
+              "category": "Testimonials and Reviews",
+              "note": "Two big quote cards side by side, one pale, one bright yellow-green, logo and name at the bottom.",
+              "href": "/?layer=captured&site=linear&category=Testimonials%20and%20Reviews"
+            },
+            {
+              "order": 8,
+              "title": "Centred two-line CTA",
+              "category": "CTA Bands",
+              "note": "'Built for the future. Available today.' with two small buttons.",
+              "href": "/?layer=captured&site=linear&category=CTA%20Bands"
+            },
+            {
+              "order": 9,
+              "title": "Dark five-column footer",
+              "category": "Footers",
+              "note": "Logo, then five tidy link columns.",
+              "href": "/?layer=captured&site=linear&category=Footers"
+            },
+            {
+              "order": 10,
+              "title": "Nav after scroll",
+              "category": "Navbars",
+              "note": "Stays fixed with a blurred dark backdrop.",
+              "href": "/?layer=captured&site=linear&category=Navbars"
+            }
+          ]
+        }
+      ]
+    },
+    "stripe": {
+      "siteId": "stripe",
+      "siteName": "Stripe",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "stripe-homepage",
+          "name": "Stripe Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "One unmistakable signature motion focal point tied to the brand story, plus two-tone display headings.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Headline with gradient-coloured words and a flowing ribbon",
+              "category": "Hero Sections",
+              "note": "Headline where the second half fades into gradient colour, a huge animated gradient ribbon on the right, live GDP counter kicker, logo strip under.",
+              "href": "/?layer=captured&site=stripe&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Transparent nav over gradient",
+              "category": "Navbars",
+              "note": "Nav sits on the hero gradient, dropdown menus with chevrons, two small pill buttons right.",
+              "href": "/?layer=captured&site=stripe&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Solid button, arrow nudges on hover",
+              "category": "Buttons and Hover States",
+              "note": "Indigo button; on hover the chevron becomes an arrow and slides right.",
+              "href": "/?layer=captured&site=stripe&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same hero with the logo row.",
+              "href": "/?layer=captured&site=stripe&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Bento with gradient art and UI",
+              "category": "Cards",
+              "note": "Bento where large tiles are pure gradient art and smaller ones show real UI; mixed sizes.",
+              "href": "/?layer=captured&site=stripe&category=Cards"
+            },
+            {
+              "order": 6,
+              "title": "Event banner card",
+              "category": "Cards",
+              "note": "Dark photo banner for an event with a stat overlay.",
+              "href": "/?layer=captured&site=stripe&category=Cards"
+            },
+            {
+              "order": 7,
+              "title": "Stats on deep indigo with light burst",
+              "category": "Stats and Counters",
+              "note": "Four big stats on a dark indigo band with a glowing burst illustration below.",
+              "href": "/?layer=captured&site=stripe&category=Stats%20and%20Counters"
+            },
+            {
+              "order": 8,
+              "title": "Enterprise section with aerial photo",
+              "category": "Sections",
+              "note": "Real aerial photo, short case lines with logos, then three expert service links.",
+              "href": "/?layer=captured&site=stripe&category=Sections"
+            },
+            {
+              "order": 9,
+              "title": "Developer section on navy with animated diagram",
+              "category": "Sections",
+              "note": "Dark navy section with a node diagram of integrations and a glowing wave chart, stats at the bottom.",
+              "href": "/?layer=captured&site=stripe&category=Sections"
+            },
+            {
+              "order": 10,
+              "title": "News carousel with arrows",
+              "category": "Carousels and Sliders",
+              "note": "Editorial cards (letter, book of the week) with small arrow buttons top right.",
+              "href": "/?layer=captured&site=stripe&category=Carousels%20and%20Sliders"
+            }
+          ]
+        }
+      ]
+    },
+    "notion": {
+      "siteId": "notion",
+      "siteName": "Notion",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "notion-homepage",
+          "name": "Notion Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Framing a sharp application UI window against a rich photography or curated colour field backdrop.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Centred headline over painterly video",
+              "category": "Hero Sections",
+              "note": "Centred two-line headline, two pill buttons, then a product window floating over a colourful painterly video.",
+              "href": "/?layer=captured&site=notion&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Centred logo-left minimal nav",
+              "category": "Navbars",
+              "note": "Small black logo, thin links, black pill 'Try Notion'.",
+              "href": "/?layer=captured&site=notion&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Black pill button",
+              "category": "Buttons and Hover States",
+              "note": "Black pill with large text.",
+              "href": "/?layer=captured&site=notion&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Wide mega menu in columns",
+              "category": "Dropdowns and Mega Menus",
+              "note": "Hover opens a wide white panel with three grouped link columns and a promo line at the bottom.",
+              "href": "/?layer=captured&site=notion&category=Dropdowns%20and%20Mega%20Menus"
+            },
+            {
+              "order": 5,
+              "title": "Product card orbited by app icons",
+              "category": "Sections",
+              "note": "Central product card with integration icons floating around it, three small feature columns below.",
+              "href": "/?layer=captured&site=notion&category=Sections"
+            },
+            {
+              "order": 6,
+              "title": "Diagram: tools flowing into one place",
+              "category": "Sections",
+              "note": "Integration list on the left, connecting lines into a central hub, workspace mockup right.",
+              "href": "/?layer=captured&site=notion&category=Sections"
+            },
+            {
+              "order": 7,
+              "title": "Customer workspaces carousel",
+              "category": "Carousels and Sliders",
+              "note": "Row of customer workspace screenshots, each with a brand-colour header strip, scroll arrows below.",
+              "href": "/?layer=captured&site=notion&category=Carousels%20and%20Sliders"
+            },
+            {
+              "order": 8,
+              "title": "Quote + link footer",
+              "category": "Footers",
+              "note": "A short quote on the left and six link columns.",
+              "href": "/?layer=captured&site=notion&category=Footers"
+            },
+            {
+              "order": 9,
+              "title": "Nav after scroll",
+              "category": "Navbars",
+              "note": "Same nav stays on white.",
+              "href": "/?layer=captured&site=notion&category=Navbars"
+            },
+            {
+              "order": 10,
+              "title": "Hero video plays a painterly scene behind the window; window content types itself in",
+              "category": "Hero Sections",
+              "note": "Hero video plays a painterly scene behind the window; window content types itself in.",
+              "href": "/?layer=captured&site=notion&category=Hero%20Sections"
+            }
+          ]
+        }
+      ]
+    },
+    "attio": {
+      "siteId": "attio",
+      "siteName": "Attio",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "attio-homepage",
+          "name": "Attio Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Sticky numbered step list synced to a changing product visual for \"How it works\" storytelling.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Centred headline over real app with soft blue fade",
+              "category": "Hero Sections",
+              "note": "Short centred headline, two small buttons, the full app UI below fading into a pale blue glow.",
+              "href": "/?layer=captured&site=attio&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Announcement bar + thin nav",
+              "category": "Navbars",
+              "note": "Dark one-line announcement bar above a thin white nav with dropdowns and a dark 'Start for free'.",
+              "href": "/?layer=captured&site=attio&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Dark rounded button",
+              "category": "Buttons and Hover States",
+              "note": "Near-black rounded rectangle with subtle inner border.",
+              "href": "/?layer=captured&site=attio&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero with live app",
+              "category": "Hero Sections",
+              "note": "App window animates a conversation and list.",
+              "href": "/?layer=captured&site=attio&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Feature story with app and chat",
+              "category": "Sections",
+              "note": "Two-line headline (bold + grey), large app table with an AI reply card, small captions under.",
+              "href": "/?layer=captured&site=attio&category=Sections"
+            },
+            {
+              "order": 6,
+              "title": "Centred feature with app panel",
+              "category": "Sections",
+              "note": "Short centred intro then a detailed app panel.",
+              "href": "/?layer=captured&site=attio&category=Sections"
+            },
+            {
+              "order": 7,
+              "title": "Dark 'Universal Context' chapter with glowing arc",
+              "category": "Sections",
+              "note": "Black section with a glowing horizon arc, five small feature columns and a wireframe grid illustration.",
+              "href": "/?layer=captured&site=attio&category=Sections"
+            },
+            {
+              "order": 8,
+              "title": "Integration icons row on dark",
+              "category": "Logo Strips and Marquees",
+              "note": "A row of app icons in dark tiles over a faint wireframe.",
+              "href": "/?layer=captured&site=attio&category=Logo%20Strips%20and%20Marquees"
+            },
+            {
+              "order": 9,
+              "title": "Developer block on dark with wireframe",
+              "category": "Sections",
+              "note": "'SDK. API. MCP.' with wireframe geometry.",
+              "href": "/?layer=captured&site=attio&category=Sections"
+            },
+            {
+              "order": 10,
+              "title": "Stats with a rising curve",
+              "category": "Stats and Counters",
+              "note": "Four stats with thin dividers beside a single rising line chart.",
+              "href": "/?layer=captured&site=attio&category=Stats%20and%20Counters"
+            }
+          ]
+        }
+      ]
+    },
+    "mercury": {
+      "siteId": "mercury",
+      "siteName": "Mercury",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "mercury-homepage",
+          "name": "Mercury Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "One cinematic grounded photography moment combined with an intentional dark-and-light section rhythm.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Full-bleed landscape photo with a desk",
+              "category": "Hero Sections",
+              "note": "A surreal photo (desk on a mountain at dawn), small centred headline, email field with button.",
+              "href": "/?layer=captured&site=mercury&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Transparent nav over photo",
+              "category": "Navbars",
+              "note": "White text links over the hero photo, small log in and a blue pill.",
+              "href": "/?layer=captured&site=mercury&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Glowing blue pill",
+              "category": "Buttons and Hover States",
+              "note": "Blue pill with a soft outer glow.",
+              "href": "/?layer=captured&site=mercury&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same hero.",
+              "href": "/?layer=captured&site=mercury&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Dark product panel with feature list",
+              "category": "Sections",
+              "note": "Dark section, short list on the left, account balances UI floating on the right.",
+              "href": "/?layer=captured&site=mercury&category=Sections"
+            },
+            {
+              "order": 6,
+              "title": "Logo strip on dark",
+              "category": "Logo Strips and Marquees",
+              "note": "'Loved by 450K+' with a row of customer logos.",
+              "href": "/?layer=captured&site=mercury&category=Logo%20Strips%20and%20Marquees"
+            },
+            {
+              "order": 7,
+              "title": "Video testimonial card",
+              "category": "Testimonials and Reviews",
+              "note": "Large dark card with a founder video and a quote.",
+              "href": "/?layer=captured&site=mercury&category=Testimonials%20and%20Reviews"
+            },
+            {
+              "order": 8,
+              "title": "Feature cards with soft 3D renders",
+              "category": "Cards",
+              "note": "2x2 cards each with a soft grey 3D render of the feature (card, toggles, upload).",
+              "href": "/?layer=captured&site=mercury&category=Cards"
+            },
+            {
+              "order": 9,
+              "title": "Single centred quote",
+              "category": "Testimonials and Reviews",
+              "note": "One large centred quote on white.",
+              "href": "/?layer=captured&site=mercury&category=Testimonials%20and%20Reviews"
+            },
+            {
+              "order": 10,
+              "title": "Feature with a glowing beam visual",
+              "category": "Sections",
+              "note": "Text list left, tall dark card with a beam of light right.",
+              "href": "/?layer=captured&site=mercury&category=Sections"
+            }
+          ]
+        }
+      ]
+    },
+    "ramp": {
+      "siteId": "ramp",
+      "siteName": "Ramp",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "ramp-homepage",
+          "name": "Ramp Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Concise promise-first hero copy paired with bold numerical proof blocks and a single high-contrast accent.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Left headline, email capture, product canvas below",
+              "category": "Hero Sections",
+              "note": "Big two-sentence headline, one line of copy, email field with lime button, then a wide product canvas with a physical card dropping in.",
+              "href": "/?layer=captured&site=ramp&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Announcement bar + nav with two CTAs",
+              "category": "Navbars",
+              "note": "Black announcement bar, then a white nav with dropdowns, sign in, a lime 'Get a demo' and a black 'Get started'.",
+              "href": "/?layer=captured&site=ramp&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Lime button with dark text",
+              "category": "Buttons and Hover States",
+              "note": "Bright lime rounded button; hover adds a soft glow ring.",
+              "href": "/?layer=captured&site=ramp&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hover ring",
+              "category": "Buttons and Hover States",
+              "note": "Glow ring appears on hover.",
+              "href": "/?layer=captured&site=ramp&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 5,
+              "title": "Hero with product canvas",
+              "category": "Hero Sections",
+              "note": "Card lands on the canvas.",
+              "href": "/?layer=captured&site=ramp&category=Hero%20Sections"
+            },
+            {
+              "order": 6,
+              "title": "Logo grid with a case video tile",
+              "category": "Logo Strips and Marquees",
+              "note": "Customer logos in a grid with one tile replaced by a person video and a $1M+ stat.",
+              "href": "/?layer=captured&site=ramp&category=Logo%20Strips%20and%20Marquees"
+            },
+            {
+              "order": 7,
+              "title": "Product bento with real UI",
+              "category": "Cards",
+              "note": "Tabs on top, bento cards with UI snippets and an integrations orbit.",
+              "href": "/?layer=captured&site=ramp&category=Cards"
+            },
+            {
+              "order": 8,
+              "title": "Interactive recommendation form",
+              "category": "Forms and Inputs",
+              "note": "Soft grey panel with a company field and selectable chips to get recommendations.",
+              "href": "/?layer=captured&site=ramp&category=Forms%20and%20Inputs"
+            },
+            {
+              "order": 9,
+              "title": "Collage of documents converging",
+              "category": "Sections",
+              "note": "Receipts, cards and spreadsheets collaged with lines pointing to the centre.",
+              "href": "/?layer=captured&site=ramp&category=Sections"
+            },
+            {
+              "order": 10,
+              "title": "Case stories with big photo and logo",
+              "category": "Testimonials and Reviews",
+              "note": "Customer logo card and a large photo of a person with name in lime.",
+              "href": "/?layer=captured&site=ramp&category=Testimonials%20and%20Reviews"
+            }
+          ]
+        }
+      ]
+    },
+    "webflow": {
+      "siteId": "webflow",
+      "siteName": "Webflow",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "webflow-homepage",
+          "name": "Webflow Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Side-by-side before/after case cards that make transformation legible in two seconds.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Left headline with rotating audience phrase and site thumbnails",
+              "category": "Hero Sections",
+              "note": "Headline left, a dropdown-style phrase on the right ('What marketing teams love about Webflow'), a row of customer site thumbnails with captions.",
+              "href": "/?layer=captured&site=webflow&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Announcement bar + nav",
+              "category": "Navbars",
+              "note": "Blue announcement bar, white nav, text log in and a blue 'Contact sales'.",
+              "href": "/?layer=captured&site=webflow&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Solid blue rectangle",
+              "category": "Buttons and Hover States",
+              "note": "Sharp blue button with small radius.",
+              "href": "/?layer=captured&site=webflow&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=webflow&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Product launch block with dark app window",
+              "category": "Sections",
+              "note": "Centred 'Source' title, large dark app screenshot, short feature list below.",
+              "href": "/?layer=captured&site=webflow&category=Sections"
+            },
+            {
+              "order": 6,
+              "title": "Customer cards with photo and stat",
+              "category": "Testimonials and Reviews",
+              "note": "Three tall photo cards of people with a big stat and quote, arrow controls.",
+              "href": "/?layer=captured&site=webflow&category=Testimonials%20and%20Reviews"
+            },
+            {
+              "order": 7,
+              "title": "Lead form beside product shot",
+              "category": "Forms and Inputs",
+              "note": "Form on the left, product visual on the right.",
+              "href": "/?layer=captured&site=webflow&category=Forms%20and%20Inputs"
+            },
+            {
+              "order": 8,
+              "title": "Recent updates cards",
+              "category": "Cards",
+              "note": "Three small dark thumbnail cards.",
+              "href": "/?layer=captured&site=webflow&category=Cards"
+            },
+            {
+              "order": 9,
+              "title": "Fanned 3D showcase of sites",
+              "category": "Image and Video Galleries",
+              "note": "Customer websites fanned out in 3D under a big hashtag title.",
+              "href": "/?layer=captured&site=webflow&category=Image%20and%20Video%20Galleries"
+            },
+            {
+              "order": 10,
+              "title": "Mixed media strip",
+              "category": "Sections",
+              "note": "Row of mixed thumbnails.",
+              "href": "/?layer=captured&site=webflow&category=Sections"
+            }
+          ]
+        }
+      ]
+    },
+    "framer": {
+      "siteId": "framer",
+      "siteName": "Framer",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "framer-homepage",
+          "name": "Framer Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "A tactile hero selector or mini sandbox visitors can click right away without navigating away.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Left headline over a live editor canvas",
+              "category": "Hero Sections",
+              "note": "Two-line headline, small CTA row with 'Connect with' icons, then the real editor canvas with a gradient-sky website inside.",
+              "href": "/?layer=captured&site=framer&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Minimal dark nav",
+              "category": "Navbars",
+              "note": "Logo, three links, log in and a white pill 'Sign up' on black.",
+              "href": "/?layer=captured&site=framer&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Glowing AI prompt box",
+              "category": "Hero Sections",
+              "note": "Hero video ends on a glowing blue prompt box in the dark, like a lit object.",
+              "href": "/?layer=captured&site=framer&category=Hero%20Sections"
+            },
+            {
+              "order": 4,
+              "title": "Agent building a site, side panel chat",
+              "category": "Sections",
+              "note": "Editor with site thumbnails and an agent chat panel on the right.",
+              "href": "/?layer=captured&site=framer&category=Sections"
+            },
+            {
+              "order": 5,
+              "title": "Feature map with faint grid",
+              "category": "Sections",
+              "note": "Features scattered on a faint grid (performance, CMS, uptime 99.99%) with arrows.",
+              "href": "/?layer=captured&site=framer&category=Sections"
+            },
+            {
+              "order": 6,
+              "title": "Showcase grid of customer sites",
+              "category": "Image and Video Galleries",
+              "note": "Mixed-size tiles of customer site screenshots, bold imagery.",
+              "href": "/?layer=captured&site=framer&category=Image%20and%20Video%20Galleries"
+            },
+            {
+              "order": 7,
+              "title": "Customer logos with 'Read story' links",
+              "category": "Logo Strips and Marquees",
+              "note": "Large logos in dark cells, each with a story link.",
+              "href": "/?layer=captured&site=framer&category=Logo%20Strips%20and%20Marquees"
+            },
+            {
+              "order": 8,
+              "title": "Marketplace browser window",
+              "category": "Sections",
+              "note": "A browser window showing templates with category columns and cards.",
+              "href": "/?layer=captured&site=framer&category=Sections"
+            },
+            {
+              "order": 9,
+              "title": "Dense dark footer",
+              "category": "Footers",
+              "note": "Many columns on black.",
+              "href": "/?layer=captured&site=framer&category=Footers"
+            },
+            {
+              "order": 10,
+              "title": "Nav after scroll",
+              "category": "Navbars",
+              "note": "Stays minimal on black.",
+              "href": "/?layer=captured&site=framer&category=Navbars"
+            }
+          ]
+        }
+      ]
+    },
+    "boxcompute": {
+      "siteId": "boxcompute",
+      "siteName": "Boxcompute",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "boxcompute-homepage",
+          "name": "Boxcompute Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Warm approachable contrast against cold SaaS peers, witty plain-English headline, and an in-house mascot with personality.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Headline with highlighted job word and a mascot at a desk",
+              "category": "Hero Sections",
+              "note": "Short punchy headline with one word on a highlight block, a cute mascot at a computer, speech-bubble task cards and quick task chips below.",
+              "href": "/?layer=captured&site=boxcompute&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Minimal text nav with dropdown chevrons",
+              "category": "Navbars",
+              "note": "Thin text nav, chevrons on menus, sign in and a dark 'Get started' on the right; no background until needed.",
+              "href": "/?layer=captured&site=boxcompute&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Rating pill as social proof",
+              "category": "Buttons and Hover States",
+              "note": "Star rating with '4.8 from 34 customers' in a rounded outline, used above the headline.",
+              "href": "/?layer=captured&site=boxcompute&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same hero; task chips act as example prompts.",
+              "href": "/?layer=captured&site=boxcompute&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Bento of real UI snippets",
+              "category": "Cards",
+              "note": "Feature bento where every tile is a small real interface piece (toggles, size picker, sign-in, file list) with a one-line caption.",
+              "href": "/?layer=captured&site=boxcompute&category=Cards"
+            },
+            {
+              "order": 6,
+              "title": "Testimonial wall, mixed light and dark cards",
+              "category": "Testimonials and Reviews",
+              "note": "Masonry wall of short quotes with stars; some cards dark to break the rhythm, rating summary top right.",
+              "href": "/?layer=captured&site=boxcompute&category=Testimonials%20and%20Reviews"
+            },
+            {
+              "order": 7,
+              "title": "Pricing as a clean three-column row",
+              "category": "Pricing Tables",
+              "note": "Three prices in a row with one-line descriptions, no heavy cards.",
+              "href": "/?layer=captured&site=boxcompute&category=Pricing%20Tables"
+            },
+            {
+              "order": 8,
+              "title": "Prompt-box CTA",
+              "category": "CTA Bands",
+              "note": "Mascot, big question 'What would you send it?' and an input box as the call to action.",
+              "href": "/?layer=captured&site=boxcompute&category=CTA%20Bands"
+            },
+            {
+              "order": 9,
+              "title": "Wide multi-column link footer",
+              "category": "Footers",
+              "note": "Long single row of link groups, very light.",
+              "href": "/?layer=captured&site=boxcompute&category=Footers"
+            },
+            {
+              "order": 10,
+              "title": "Nav after scroll",
+              "category": "Navbars",
+              "note": "Stays at the top with a light background behind it.",
+              "href": "/?layer=captured&site=boxcompute&category=Navbars"
+            }
+          ]
+        }
+      ]
+    },
+    "hanees": {
+      "siteId": "hanees",
+      "siteName": "Hanees Hazli",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "hanees-homepage",
+          "name": "Hanees Hazli Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Proof-first storytelling rhythm, an interactive before/after drag slider, punchy data hooks, and fearless warm palette contrast.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Split hero with portrait in a circle",
+              "category": "Hero Sections",
+              "note": "Bold headline with one accent word, cut-out portrait on a solid circle, a floating stat badge and a booking-status kicker with a pulsing dot.",
+              "href": "/?layer=captured&site=hanees&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Floating dark pill nav",
+              "category": "Navbars",
+              "note": "Dark pill nav floating over the page, active item as a filled pill, the CTA split into its own pill on the right.",
+              "href": "/?layer=captured&site=hanees&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Hero into services peek",
+              "category": "Hero Sections",
+              "note": "The next dark panel peeks up under the hero, inviting the scroll.",
+              "href": "/?layer=captured&site=hanees&category=Hero%20Sections"
+            },
+            {
+              "order": 4,
+              "title": "Service cards in a dark panel",
+              "category": "Cards",
+              "note": "Rounded dark panel holding four service cards with icon tiles and round arrow buttons.",
+              "href": "/?layer=captured&site=hanees&category=Cards"
+            },
+            {
+              "order": 5,
+              "title": "Skill bars and tool logos",
+              "category": "Stats and Counters",
+              "note": "Percentage skill bars beside a grid of tool logos.",
+              "href": "/?layer=captured&site=hanees&category=Stats%20and%20Counters"
+            },
+            {
+              "order": 6,
+              "title": "Vertical reels grid",
+              "category": "Image and Video Galleries",
+              "note": "Eight 9:16 video reels in a grid, each labelled with the project; reads as a feed of real work.",
+              "href": "/?layer=captured&site=hanees&category=Image%20and%20Video%20Galleries"
+            },
+            {
+              "order": 7,
+              "title": "Data-led hook with stats",
+              "category": "Stats and Counters",
+              "note": "A data headline (85% watch on mute) with phone mockups and three stat callouts.",
+              "href": "/?layer=captured&site=hanees&category=Stats%20and%20Counters"
+            },
+            {
+              "order": 8,
+              "title": "AI photo demo: input to output",
+              "category": "Before/After and Comparisons",
+              "note": "Input photo and prompt card on top, the generated product shots below; a process shown as a mini case study.",
+              "href": "/?layer=captured&site=hanees&category=Before%2FAfter%20and%20Comparisons"
+            },
+            {
+              "order": 9,
+              "title": "Website screenshots marquee",
+              "category": "Image and Video Galleries",
+              "note": "Dark panel of browser-framed website screenshots in rows that keep scrolling.",
+              "href": "/?layer=captured&site=hanees&category=Image%20and%20Video%20Galleries"
+            },
+            {
+              "order": 10,
+              "title": "Testimonial cards",
+              "category": "Testimonials and Reviews",
+              "note": "Three cards with stars, quote and avatar row.",
+              "href": "/?layer=captured&site=hanees&category=Testimonials%20and%20Reviews"
+            }
+          ]
+        }
+      ]
+    },
+    "vrs": {
+      "siteId": "vrs",
+      "siteName": "VR Solutions (VRS)",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "vrs-homepage",
+          "name": "VR Solutions (VRS) Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "One restrained full-width atmospheric canvas behind a dark hero with clean eyebrow typography.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Particle wave hero",
+              "category": "Hero Sections",
+              "note": "Monospace kicker, two-line headline with the second line in blue, a flowing particle wave across the background, partner logos at the bottom.",
+              "href": "/?layer=captured&site=vrs&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Uppercase small-caps nav",
+              "category": "Navbars",
+              "note": "Tiny uppercase links with dropdowns and an outlined 'Contact' pill on dark.",
+              "href": "/?layer=captured&site=vrs&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Dark dropdown with descriptions",
+              "category": "Dropdowns and Mega Menus",
+              "note": "A narrow dark panel listing solutions, each with a short description line.",
+              "href": "/?layer=captured&site=vrs&category=Dropdowns%20and%20Mega%20Menus"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=vrs&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "About with building photo and stats",
+              "category": "Stats and Counters",
+              "note": "Text left, cut-out building photo right, stats row with dividers below.",
+              "href": "/?layer=captured&site=vrs&category=Stats%20and%20Counters"
+            },
+            {
+              "order": 6,
+              "title": "Solution cards with photos",
+              "category": "Cards",
+              "note": "Large photo card plus two stacked cards, each with a dark overlay title.",
+              "href": "/?layer=captured&site=vrs&category=Cards"
+            },
+            {
+              "order": 7,
+              "title": "Group company cards",
+              "category": "Cards",
+              "note": "Three dark cards with company logos and short descriptions.",
+              "href": "/?layer=captured&site=vrs&category=Cards"
+            },
+            {
+              "order": 8,
+              "title": "Centred CTA over a glowing horizon, card footer",
+              "category": "Footers",
+              "note": "CTA with a glowing earth-horizon arc, footer inside a rounded dark card.",
+              "href": "/?layer=captured&site=vrs&category=Footers"
+            },
+            {
+              "order": 9,
+              "title": "Nav after scroll",
+              "category": "Navbars",
+              "note": "Stays dark.",
+              "href": "/?layer=captured&site=vrs&category=Navbars"
+            },
+            {
+              "order": 10,
+              "title": "Particle wave ripples slowly behind the hero",
+              "category": "Hero Sections",
+              "note": "Particle wave ripples slowly behind the hero.",
+              "href": "/?layer=captured&site=vrs&category=Hero%20Sections"
+            }
+          ]
+        }
+      ]
+    },
+    "nextplus": {
+      "siteId": "nextplus",
+      "siteName": "Nextplus System",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "nextplus-homepage",
+          "name": "Nextplus System Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "A clickable radial/segmented wheel letting visitors inspect core capabilities or modules in one compact stage.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Video hero with purple overlay",
+              "category": "Hero Sections",
+              "note": "Real control-room footage under a purple overlay, small uppercase kicker in an outlined capsule, centred two-tone headline, two buttons, certification logos.",
+              "href": "/?layer=captured&site=nextplus&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "White nav with purple CTA",
+              "category": "Navbars",
+              "note": "Logo, links with dropdowns, small purple 'Get in touch'.",
+              "href": "/?layer=captured&site=nextplus&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Purple button with arrow",
+              "category": "Buttons and Hover States",
+              "note": "Rounded purple button with arrow.",
+              "href": "/?layer=captured&site=nextplus&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero with stats row",
+              "category": "Hero Sections",
+              "note": "Stats row (15+, 30+, 80+, 24/7) at the hero's bottom edge.",
+              "href": "/?layer=captured&site=nextplus&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Segmented wheel selector",
+              "category": "Tabs and Toggles",
+              "note": "A circular wheel split into four solutions; selecting a segment changes the text beside it, with pager dots.",
+              "href": "/?layer=captured&site=nextplus&category=Tabs%20and%20Toggles"
+            },
+            {
+              "order": 6,
+              "title": "Project photo carousel on purple",
+              "category": "Carousels and Sliders",
+              "note": "Photos of built control rooms in a sliding row with tags.",
+              "href": "/?layer=captured&site=nextplus&category=Carousels%20and%20Sliders"
+            },
+            {
+              "order": 7,
+              "title": "Product cards with arrows",
+              "category": "Carousels and Sliders",
+              "note": "Server product cards with images and spec links, arrows on the left.",
+              "href": "/?layer=captured&site=nextplus&category=Carousels%20and%20Sliders"
+            },
+            {
+              "order": 8,
+              "title": "Blog cards with dark photo tops",
+              "category": "Cards",
+              "note": "Three news cards with dark photo backgrounds and text over them.",
+              "href": "/?layer=captured&site=nextplus&category=Cards"
+            },
+            {
+              "order": 9,
+              "title": "Light contact footer",
+              "category": "Footers",
+              "note": "Contact details and sitemap on white.",
+              "href": "/?layer=captured&site=nextplus&category=Footers"
+            },
+            {
+              "order": 10,
+              "title": "Nav after scroll",
+              "category": "Navbars",
+              "note": "Stays white and sticky.",
+              "href": "/?layer=captured&site=nextplus&category=Navbars"
+            }
+          ]
+        }
+      ]
+    },
+    "mewah-tech": {
+      "siteId": "mewah-tech",
+      "siteName": "Mewah Tech (MTSS)",
+      "summary": "Captured homepage flow distilled into 9 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "mewah-tech-homepage",
+          "name": "Mewah Tech (MTSS) Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Authentic local team photography and foreground cutout treatments that humanize technical B2B offerings.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Cut-out team photo over a dark banner",
+              "category": "Hero Sections",
+              "note": "Rounded dark banner with headline left and a cut-out of three staff on the right.",
+              "href": "/?layer=captured&site=mewah-tech&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Top info bar + nav",
+              "category": "Navbars",
+              "note": "Dark utility bar with hours, phone, email and address above the main nav.",
+              "href": "/?layer=captured&site=mewah-tech&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Rounded solid pill",
+              "category": "Buttons and Hover States",
+              "note": "Bold pill button.",
+              "href": "/?layer=captured&site=mewah-tech&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=mewah-tech&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Photo service cards",
+              "category": "Cards",
+              "note": "Three tall photo cards with title and 'Read more' bar at the bottom.",
+              "href": "/?layer=captured&site=mewah-tech&category=Cards"
+            },
+            {
+              "order": 6,
+              "title": "Portrait with arc and icon tiles",
+              "category": "Sections",
+              "note": "Cut-out portrait on a big arc shape, three dark feature tiles overlapping the bottom.",
+              "href": "/?layer=captured&site=mewah-tech&category=Sections"
+            },
+            {
+              "order": 7,
+              "title": "Government agency logo marquee",
+              "category": "Logo Strips and Marquees",
+              "note": "Logos of agencies scrolling sideways under a short heading.",
+              "href": "/?layer=captured&site=mewah-tech&category=Logo%20Strips%20and%20Marquees"
+            },
+            {
+              "order": 8,
+              "title": "Section 5",
+              "category": "Sections",
+              "note": "Section 5 captured on desktop viewport.",
+              "href": "/?layer=captured&site=mewah-tech&category=Sections"
+            },
+            {
+              "order": 9,
+              "title": "Agency logos scroll sideways continuously",
+              "category": "Logo Strips and Marquees",
+              "note": "Agency logos scroll sideways continuously.",
+              "href": "/?layer=captured&site=mewah-tech&category=Logo%20Strips%20and%20Marquees"
+            }
+          ]
+        }
+      ]
+    },
+    "keris-sakti": {
+      "siteId": "keris-sakti",
+      "siteName": "Keris Sakti Group",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "keris-sakti-homepage",
+          "name": "Keris Sakti Group Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "A dedicated Malaysia geographic map visual to communicate nationwide market coverage.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Floating dark capsule nav",
+              "category": "Navbars",
+              "note": "Nav inside a rounded dark capsule floating over the hero, two red buttons on the right.",
+              "href": "/?layer=captured&site=keris-sakti&category=Navbars"
+            },
+            {
+              "order": 2,
+              "title": "Small white dropdown",
+              "category": "Dropdowns and Mega Menus",
+              "note": "Plain white list under 'About Us'.",
+              "href": "/?layer=captured&site=keris-sakti&category=Dropdowns%20and%20Mega%20Menus"
+            },
+            {
+              "order": 3,
+              "title": "Client logo strip",
+              "category": "Logo Strips and Marquees",
+              "note": "'Trusted by product-led teams' with a row of grey logos.",
+              "href": "/?layer=captured&site=keris-sakti&category=Logo%20Strips%20and%20Marquees"
+            },
+            {
+              "order": 4,
+              "title": "Numbered service cards with photo bottoms",
+              "category": "Cards",
+              "note": "Cards with big outlined numbers (01, 02, 03), text, a dark photo and a full-width red button.",
+              "href": "/?layer=captured&site=keris-sakti&category=Cards"
+            },
+            {
+              "order": 5,
+              "title": "Coverflow product carousel",
+              "category": "Carousels and Sliders",
+              "note": "Product shirts in a 3D coverflow: centre card raised with a red glow, neighbours tilted behind; category tabs above.",
+              "href": "/?layer=captured&site=keris-sakti&category=Carousels%20and%20Sliders"
+            },
+            {
+              "order": 6,
+              "title": "Dark map of outlets with address cards",
+              "category": "Maps",
+              "note": "Dark red map of Malaysia with location pins, search bar and address cards below.",
+              "href": "/?layer=captured&site=keris-sakti&category=Maps"
+            },
+            {
+              "order": 7,
+              "title": "Bento mixing red tiles and photos",
+              "category": "Cards",
+              "note": "Bento of solid red text tiles and dark photo tiles.",
+              "href": "/?layer=captured&site=keris-sakti&category=Cards"
+            },
+            {
+              "order": 8,
+              "title": "News + FAQ",
+              "category": "Sections",
+              "note": "Video card and article, three news cards, then FAQ with tabs.",
+              "href": "/?layer=captured&site=keris-sakti&category=Sections"
+            },
+            {
+              "order": 9,
+              "title": "CTA with red brush curves",
+              "category": "CTA Bands",
+              "note": "White CTA card with red curved brush shapes at the sides.",
+              "href": "/?layer=captured&site=keris-sakti&category=CTA%20Bands"
+            },
+            {
+              "order": 10,
+              "title": "Partner agency logos",
+              "category": "Logo Strips and Marquees",
+              "note": "Row of government agency crests.",
+              "href": "/?layer=captured&site=keris-sakti&category=Logo%20Strips%20and%20Marquees"
+            }
+          ]
+        }
+      ]
+    },
+    "glide-marine": {
+      "siteId": "glide-marine",
+      "siteName": "Glide Marine",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "glide-marine-homepage",
+          "name": "Glide Marine Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Full-bleed moody photography anchored by deep navy reading sections.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Full-bleed industrial photo hero",
+              "category": "Hero Sections",
+              "note": "Ship propeller photo, headline left, blue and text buttons.",
+              "href": "/?layer=captured&site=glide-marine&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Utility bar + white nav",
+              "category": "Navbars",
+              "note": "Dark utility bar with hours, phone and address; white nav with a blue pill 'Contact Us'.",
+              "href": "/?layer=captured&site=glide-marine&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Uppercase blue pill",
+              "category": "Buttons and Hover States",
+              "note": "Bright blue uppercase pill.",
+              "href": "/?layer=captured&site=glide-marine&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Simple white dropdown",
+              "category": "Dropdowns and Mega Menus",
+              "note": "Small list of company pages.",
+              "href": "/?layer=captured&site=glide-marine&category=Dropdowns%20and%20Mega%20Menus"
+            },
+            {
+              "order": 5,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=glide-marine&category=Hero%20Sections"
+            },
+            {
+              "order": 6,
+              "title": "Dark service cards over a photo",
+              "category": "Cards",
+              "note": "Navy cards with line icons sitting on a faded photo.",
+              "href": "/?layer=captured&site=glide-marine&category=Cards"
+            },
+            {
+              "order": 7,
+              "title": "Scroll-driven engine strip",
+              "category": "Sections",
+              "note": "Engine photos slide sideways as you scroll down.",
+              "href": "/?layer=captured&site=glide-marine&category=Sections"
+            },
+            {
+              "order": 8,
+              "title": "Agency logos",
+              "category": "Logo Strips and Marquees",
+              "note": "Client and government logos in a row.",
+              "href": "/?layer=captured&site=glide-marine&category=Logo%20Strips%20and%20Marquees"
+            },
+            {
+              "order": 9,
+              "title": "News list + video card",
+              "category": "Sections",
+              "note": "News list left, YouTube video card right.",
+              "href": "/?layer=captured&site=glide-marine&category=Sections"
+            },
+            {
+              "order": 10,
+              "title": "Dark ocean CTA",
+              "category": "CTA Bands",
+              "note": "Wide dark ocean photo with centred headline and two buttons.",
+              "href": "/?layer=captured&site=glide-marine&category=CTA%20Bands"
+            }
+          ]
+        }
+      ]
+    },
+    "wsh-law": {
+      "siteId": "wsh-law",
+      "siteName": "Wan Shahrizal, Hari & Co",
+      "summary": "Captured homepage flow distilled into 9 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "wsh-law-homepage",
+          "name": "Wan Shahrizal, Hari & Co Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Restrained dark palette paired with factual animated stat counters and generous editorial whitespace.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Dark photo hero, centred serif-feel headline",
+              "category": "Hero Sections",
+              "note": "Dim photo of legal work, centred two-line headline, plum pill and outline pill buttons.",
+              "href": "/?layer=captured&site=wsh-law&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Plum gradient nav, uppercase",
+              "category": "Navbars",
+              "note": "Deep plum-to-black gradient bar, tiny uppercase links, white pill 'Let's Talk'.",
+              "href": "/?layer=captured&site=wsh-law&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=wsh-law&category=Hero%20Sections"
+            },
+            {
+              "order": 4,
+              "title": "Stats strip with dividers",
+              "category": "Stats and Counters",
+              "note": "Four stats in a thin dark strip with vertical dividers.",
+              "href": "/?layer=captured&site=wsh-law&category=Stats%20and%20Counters"
+            },
+            {
+              "order": 5,
+              "title": "Partners group photo fading to black",
+              "category": "Sections",
+              "note": "Group photo of the partners fading into the dark background with a plum glow.",
+              "href": "/?layer=captured&site=wsh-law&category=Sections"
+            },
+            {
+              "order": 6,
+              "title": "About split text",
+              "category": "Sections",
+              "note": "Short statement left, longer paragraphs right, small pill button.",
+              "href": "/?layer=captured&site=wsh-law&category=Sections"
+            },
+            {
+              "order": 7,
+              "title": "Practice area photo cards carousel",
+              "category": "Carousels and Sliders",
+              "note": "Numbered photo cards with dark overlays sliding sideways, small arrow buttons.",
+              "href": "/?layer=captured&site=wsh-law&category=Carousels%20and%20Sliders"
+            },
+            {
+              "order": 8,
+              "title": "Dark footer with three offices",
+              "category": "Footers",
+              "note": "Logo and registration numbers, then head office and branch addresses.",
+              "href": "/?layer=captured&site=wsh-law&category=Footers"
+            },
+            {
+              "order": 9,
+              "title": "Page fades in from white on load",
+              "category": "Hero Sections",
+              "note": "Page fades in from white on load.",
+              "href": "/?layer=captured&site=wsh-law&category=Hero%20Sections"
+            }
+          ]
+        }
+      ]
+    },
+    "voyserra": {
+      "siteId": "voyserra",
+      "siteName": "Voyserra Vacation",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "voyserra-homepage",
+          "name": "Voyserra Vacation Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Cinematic rounded hero framing + oversized display card headings + clean category tab switching.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Framed cinematic hero",
+              "category": "Hero Sections",
+              "note": "Airplane-wing sunset photo inside a rounded frame with margins, brand wordmark on the sky, small capsule kicker and headline bottom-left.",
+              "href": "/?layer=captured&site=voyserra&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Floating glass pill nav over hero",
+              "category": "Navbars",
+              "note": "Translucent pill nav floating inside the hero frame, active item filled, round Login pill with arrow.",
+              "href": "/?layer=captured&site=voyserra&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=voyserra&category=Hero%20Sections"
+            },
+            {
+              "order": 4,
+              "title": "Benefit cards 3x2",
+              "category": "Cards",
+              "note": "Six small cards with icon tiles and short text.",
+              "href": "/?layer=captured&site=voyserra&category=Cards"
+            },
+            {
+              "order": 5,
+              "title": "Filterable package grid",
+              "category": "Tabs and Toggles",
+              "note": "Destination filter tabs above a grid of photo cards with the place name huge on the photo, price and a button.",
+              "href": "/?layer=captured&site=voyserra&category=Tabs%20and%20Toggles"
+            },
+            {
+              "order": 6,
+              "title": "Review slider with arrows",
+              "category": "Testimonials and Reviews",
+              "note": "Row of review cards with stars and avatars, arrows top right.",
+              "href": "/?layer=captured&site=voyserra&category=Testimonials%20and%20Reviews"
+            },
+            {
+              "order": 7,
+              "title": "Mosaic gallery",
+              "category": "Image and Video Galleries",
+              "note": "Big and small photo tiles with place names, mosaic layout.",
+              "href": "/?layer=captured&site=voyserra&category=Image%20and%20Video%20Galleries"
+            },
+            {
+              "order": 8,
+              "title": "FAQ list with WhatsApp prompt",
+              "category": "FAQ and Accordions",
+              "note": "Title and WhatsApp link left, accordion list right.",
+              "href": "/?layer=captured&site=voyserra&category=FAQ%20and%20Accordions"
+            },
+            {
+              "order": 9,
+              "title": "Dark rounded footer card",
+              "category": "Footers",
+              "note": "Footer inside a dark rounded card with columns.",
+              "href": "/?layer=captured&site=voyserra&category=Footers"
+            },
+            {
+              "order": 10,
+              "title": "Nav after scroll",
+              "category": "Navbars",
+              "note": "Pill nav turns solid white.",
+              "href": "/?layer=captured&site=voyserra&category=Navbars"
+            }
+          ]
+        }
+      ]
+    },
+    "abz-tours": {
+      "siteId": "abz-tours",
+      "siteName": "ABZ Tours",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "abz-tours-homepage",
+          "name": "ABZ Tours Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Single-word accent highlighting inside an editorial headline paired with a compact hero trust strip.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Full-bleed landscape with lime accent word",
+              "category": "Hero Sections",
+              "note": "Alpine photo, small hashtag capsule, headline with the last word in lime, two buttons.",
+              "href": "/?layer=captured&site=abz-tours&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "White nav with lime login pill",
+              "category": "Navbars",
+              "note": "Uppercase small links with dropdown, lime pill 'Login / Register'.",
+              "href": "/?layer=captured&site=abz-tours&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Rounded button with arrow",
+              "category": "Buttons and Hover States",
+              "note": "Rounded solid button with arrow.",
+              "href": "/?layer=captured&site=abz-tours&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Tour types dropdown with descriptions",
+              "category": "Dropdowns and Mega Menus",
+              "note": "White card with tour types, each with a short grey description.",
+              "href": "/?layer=captured&site=abz-tours&category=Dropdowns%20and%20Mega%20Menus"
+            },
+            {
+              "order": 5,
+              "title": "Hero with trust strip",
+              "category": "Hero Sections",
+              "note": "A strip of four trust points sits under the hero.",
+              "href": "/?layer=captured&site=abz-tours&category=Hero%20Sections"
+            },
+            {
+              "order": 6,
+              "title": "Region cards with an illustrated 'Not sure yet?' card",
+              "category": "Cards",
+              "note": "Two photo region cards and a navy card with a compass illustration for undecided visitors.",
+              "href": "/?layer=captured&site=abz-tours&category=Cards"
+            },
+            {
+              "order": 7,
+              "title": "Package cards with ribbon, price and seats",
+              "category": "Cards",
+              "note": "Photo cards with corner ribbon, seats-left label, crossed-out price and a 'View details' button.",
+              "href": "/?layer=captured&site=abz-tours&category=Cards"
+            },
+            {
+              "order": 8,
+              "title": "Departure list with seat badges",
+              "category": "Sections",
+              "note": "Rows of upcoming departures with dates, small 'seats left' bars, price and red 'Book now'.",
+              "href": "/?layer=captured&site=abz-tours&category=Sections"
+            },
+            {
+              "order": 9,
+              "title": "4-step booking on navy",
+              "category": "Sections",
+              "note": "Four numbered step cards with icons on a navy band.",
+              "href": "/?layer=captured&site=abz-tours&category=Sections"
+            },
+            {
+              "order": 10,
+              "title": "Why-us cards 3x2",
+              "category": "Cards",
+              "note": "Six small outlined cards with icons.",
+              "href": "/?layer=captured&site=abz-tours&category=Cards"
+            }
+          ]
+        }
+      ]
+    },
+    "bilik-sewa-malaysia": {
+      "siteId": "bilik-sewa-malaysia",
+      "siteName": "Bilik Sewa Malaysia",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "bilik-sewa-malaysia-homepage",
+          "name": "Bilik Sewa Malaysia Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Embedding a functional interactive widget inside the hero alongside authentic local human photography.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Cut-out person with floating benefit badges and a search bar",
+              "category": "Hero Sections",
+              "note": "Navy-to-sunset city hero, three short headline lines with the last in colour, a cut-out woman holding keys, three floating badges beside her, a search bar overlapping the bottom edge.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Top bar with WhatsApp + BM/EN toggle, white nav",
+              "category": "Navbars",
+              "note": "Thin dark bar with hours, WhatsApp and a BM/EN segmented toggle; white nav with an underlined active link and a bold CTA.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Bold rounded button with arrow",
+              "category": "Buttons and Hover States",
+              "note": "Large rounded button with arrow.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Why-us cards with emoji-style icons",
+              "category": "Cards",
+              "note": "Four small cards with colourful icons.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Cards"
+            },
+            {
+              "order": 6,
+              "title": "Room listing cards",
+              "category": "Cards",
+              "note": "Room photo cards with tags, price range and arrows.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Cards"
+            },
+            {
+              "order": 7,
+              "title": "Location cards with tags",
+              "category": "Carousels and Sliders",
+              "note": "Dark city cards with area tags and 'from' prices, sliding.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Carousels%20and%20Sliders"
+            },
+            {
+              "order": 8,
+              "title": "Three steps beside a photo",
+              "category": "Sections",
+              "note": "Numbered steps list with a photo and a floating note card.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Sections"
+            },
+            {
+              "order": 9,
+              "title": "Navy CTA card with cut-out staff",
+              "category": "CTA Bands",
+              "note": "Rounded navy card, cut-out staff on the left, CTA and WhatsApp buttons.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=CTA%20Bands"
+            },
+            {
+              "order": 10,
+              "title": "Navy footer",
+              "category": "Footers",
+              "note": "Columns with locations and contact.",
+              "href": "/?layer=captured&site=bilik-sewa-malaysia&category=Footers"
+            }
+          ]
+        }
+      ]
+    },
+    "kembara-meals": {
+      "siteId": "kembara-meals",
+      "siteName": "Kembara Meals",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "kembara-meals-homepage",
+          "name": "Kembara Meals Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Bold typographic title reveal rhythm and high-contrast product-in-context staging.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Huge brand title over a mountain photo with stats",
+              "category": "Hero Sections",
+              "note": "Mountain hiker photo, giant red brand name in the centre, subtitle, three stats in white and a CTA.",
+              "href": "/?layer=captured&site=kembara-meals&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Promo bar + nav with cart",
+              "category": "Navbars",
+              "note": "Bright promo bar with a yellow pill button above a white nav with a red CTA and cart icon.",
+              "href": "/?layer=captured&site=kembara-meals&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Uppercase red block button",
+              "category": "Buttons and Hover States",
+              "note": "Dark red uppercase button with small radius.",
+              "href": "/?layer=captured&site=kembara-meals&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=kembara-meals&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Glowing world map with booking form",
+              "category": "Maps",
+              "note": "Dark dotted world map with glowing red points under a date/booking form bar.",
+              "href": "/?layer=captured&site=kembara-meals&category=Maps"
+            },
+            {
+              "order": 6,
+              "title": "Combo product cards with price banners",
+              "category": "Cards",
+              "note": "Product bundle cards styled as posters with big RM prices and add-to-cart buttons.",
+              "href": "/?layer=captured&site=kembara-meals&category=Cards"
+            },
+            {
+              "order": 7,
+              "title": "Product in an open suitcase with feature labels",
+              "category": "Sections",
+              "note": "Photo of meals in a suitcase with red feature labels around it.",
+              "href": "/?layer=captured&site=kembara-meals&category=Sections"
+            },
+            {
+              "order": 8,
+              "title": "Certification badges over photos",
+              "category": "Sections",
+              "note": "Halal and GMP badges over factory and nature photos in a slider.",
+              "href": "/?layer=captured&site=kembara-meals&category=Sections"
+            },
+            {
+              "order": 9,
+              "title": "Red panel of market icons + video cards",
+              "category": "Cards",
+              "note": "Red rounded panel with line icons for each market, two video cards below.",
+              "href": "/?layer=captured&site=kembara-meals&category=Cards"
+            },
+            {
+              "order": 10,
+              "title": "Influencer testimonial cards",
+              "category": "Testimonials and Reviews",
+              "note": "Dark cards with avatar, name, role and quote, sliding.",
+              "href": "/?layer=captured&site=kembara-meals&category=Testimonials%20and%20Reviews"
+            }
+          ]
+        }
+      ]
+    },
+    "kerepek-mastuki": {
+      "siteId": "kerepek-mastuki",
+      "siteName": "Kerepek Mastuki",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "kerepek-mastuki-homepage",
+          "name": "Kerepek Mastuki Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Direct, energetic local consumer warmth that avoids sterile corporate templates.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Poster-style hero slider",
+              "category": "Hero Sections",
+              "note": "Hero slides are designed posters (big script text, product photos, icon rows) rather than live text.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Navy nav with search and yellow CTA",
+              "category": "Navbars",
+              "note": "Navy bar with logo, search field, links and a yellow pill.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Second hero slide",
+              "category": "Hero Sections",
+              "note": "'Visit Us' slide with address and shop photo.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Hero%20Sections"
+            },
+            {
+              "order": 4,
+              "title": "Photo strip marquee with rating pill",
+              "category": "Image and Video Galleries",
+              "note": "Strip of real shop photos scrolling, rating pill and trust line under.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Image%20and%20Video%20Galleries"
+            },
+            {
+              "order": 5,
+              "title": "Product grid with ratings and add buttons",
+              "category": "Cards",
+              "note": "Product cards with photo, stars, price and a navy add button.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Cards"
+            },
+            {
+              "order": 6,
+              "title": "Colour category tiles",
+              "category": "Cards",
+              "note": "Bold colour tiles for categories with product photos, icon benefits row below.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Cards"
+            },
+            {
+              "order": 7,
+              "title": "Comparison table with stats",
+              "category": "Sections",
+              "note": "Us-vs-them check table with stats under.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Sections"
+            },
+            {
+              "order": 8,
+              "title": "Story card with cut-out founder",
+              "category": "CTA Bands",
+              "note": "Navy card with text and a cut-out person holding the product.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=CTA%20Bands"
+            },
+            {
+              "order": 9,
+              "title": "Review screenshots from marketplaces",
+              "category": "Testimonials and Reviews",
+              "note": "Phone screenshots of Shopee, TikTok and Google reviews.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Testimonials%20and%20Reviews"
+            },
+            {
+              "order": 10,
+              "title": "Wholesale block with arch portrait",
+              "category": "Sections",
+              "note": "Person in an arch shape, product icons and two video cards.",
+              "href": "/?layer=captured&site=kerepek-mastuki&category=Sections"
+            }
+          ]
+        }
+      ]
+    },
+    "muallim-arif": {
+      "siteId": "muallim-arif",
+      "siteName": "Muallim Arif",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "muallim-arif-homepage",
+          "name": "Muallim Arif Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Conversational pain-point cards phrased in the customer's exact spoken words rather than stiff corporate jargon.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Purple pattern hero with cut-out presenter in a yellow circle",
+              "category": "Hero Sections",
+              "note": "Purple maze-pattern background, bold italic headline, yellow button, cut-out presenter on a yellow circle with floating benefit speech cards.",
+              "href": "/?layer=captured&site=muallim-arif&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Purple pattern nav",
+              "category": "Navbars",
+              "note": "Purple nav over a maze pattern with a dark 'Shop now' pill.",
+              "href": "/?layer=captured&site=muallim-arif&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Yellow block button",
+              "category": "Buttons and Hover States",
+              "note": "Bright yellow block with bold uppercase dark text.",
+              "href": "/?layer=captured&site=muallim-arif&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Small white shop dropdown",
+              "category": "Dropdowns and Mega Menus",
+              "note": "Short list of shop categories.",
+              "href": "/?layer=captured&site=muallim-arif&category=Dropdowns%20and%20Mega%20Menus"
+            },
+            {
+              "order": 5,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=muallim-arif&category=Hero%20Sections"
+            },
+            {
+              "order": 6,
+              "title": "Pain-point photo cards",
+              "category": "Cards",
+              "note": "'Are you one of these?' with four photo cards captioned in yellow on dark.",
+              "href": "/?layer=captured&site=muallim-arif&category=Cards"
+            },
+            {
+              "order": 7,
+              "title": "Founder cut-out with solution bullets",
+              "category": "Sections",
+              "note": "Cut-out founder with logo, headline and purple bullet buttons.",
+              "href": "/?layer=captured&site=muallim-arif&category=Sections"
+            },
+            {
+              "order": 8,
+              "title": "Purple accordion of reasons",
+              "category": "FAQ and Accordions",
+              "note": "Reasons as a stack of expanding rows on purple, highlighted words in yellow.",
+              "href": "/?layer=captured&site=muallim-arif&category=FAQ%20and%20Accordions"
+            },
+            {
+              "order": 9,
+              "title": "About the founder",
+              "category": "Sections",
+              "note": "Cut-out founder with logo, short bio and button.",
+              "href": "/?layer=captured&site=muallim-arif&category=Sections"
+            },
+            {
+              "order": 10,
+              "title": "Ebook product cards",
+              "category": "Cards",
+              "note": "Ebook covers in a row with price and yellow add buttons.",
+              "href": "/?layer=captured&site=muallim-arif&category=Cards"
+            }
+          ]
+        }
+      ]
+    },
+    "atb": {
+      "siteId": "atb",
+      "siteName": "Akademi Teknikal Bitara (ATB)",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "atb-homepage",
+          "name": "Akademi Teknikal Bitara (ATB) Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Action-oriented real photography paired cleanly with an accreditation / capability proof strip.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Cut-out trainees collage hero",
+              "category": "Hero Sections",
+              "note": "Headline left with the key phrase in red, cut-out trainees (welder, engineers) collaged on the right, accreditation strip at the bottom.",
+              "href": "/?layer=captured&site=atb&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "White nav with red CTA",
+              "category": "Navbars",
+              "note": "Logo, uppercase links, red 'Semak Kelayakan' button; red contact bar above on phone.",
+              "href": "/?layer=captured&site=atb&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Solid red rounded button",
+              "category": "Buttons and Hover States",
+              "note": "Red button with white text.",
+              "href": "/?layer=captured&site=atb&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=atb&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "Accreditation logo strip",
+              "category": "Logo Strips and Marquees",
+              "note": "Agency and partner logos on a pale band.",
+              "href": "/?layer=captured&site=atb&category=Logo%20Strips%20and%20Marquees"
+            },
+            {
+              "order": 6,
+              "title": "Framed photo with text",
+              "category": "Sections",
+              "note": "Photo with a red outline frame offset behind it, text right.",
+              "href": "/?layer=captured&site=atb&category=Sections"
+            },
+            {
+              "order": 7,
+              "title": "Course list cards",
+              "category": "Cards",
+              "note": "Course rows: photo, title, rating, details and a red button.",
+              "href": "/?layer=captured&site=atb&category=Cards"
+            },
+            {
+              "order": 8,
+              "title": "Red promo band with cut-out people",
+              "category": "CTA Bands",
+              "note": "Red band with course bullets and cut-out trainees.",
+              "href": "/?layer=captured&site=atb&category=CTA%20Bands"
+            },
+            {
+              "order": 9,
+              "title": "Category photo tiles",
+              "category": "Cards",
+              "note": "Dark photo tiles for course categories with an icon in the corner.",
+              "href": "/?layer=captured&site=atb&category=Cards"
+            },
+            {
+              "order": 10,
+              "title": "Stats in white cards on a dark red band",
+              "category": "Stats and Counters",
+              "note": "Three stat cards with icons on maroon.",
+              "href": "/?layer=captured&site=atb&category=Stats%20and%20Counters"
+            }
+          ]
+        }
+      ]
+    },
+    "zk-racing": {
+      "siteId": "zk-racing",
+      "siteName": "ZK Racing",
+      "summary": "Captured homepage flow distilled into 7 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "zk-racing-homepage",
+          "name": "ZK Racing Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "High-energy portrait photography with disciplined edge framing and high contrast.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Rider photo hero with names in italic caps",
+              "category": "Hero Sections",
+              "note": "Wide rider group photo with a diagonal brand slash and rider names in bold italic caps above each rider.",
+              "href": "/?layer=captured&site=zk-racing&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Solid red nav bar",
+              "category": "Navbars",
+              "note": "Full-width red bar with white links and dropdowns.",
+              "href": "/?layer=captured&site=zk-racing&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Small white dropdown",
+              "category": "Dropdowns and Mega Menus",
+              "note": "Plain list of teams.",
+              "href": "/?layer=captured&site=zk-racing&category=Dropdowns%20and%20Mega%20Menus"
+            },
+            {
+              "order": 4,
+              "title": "Hero slide",
+              "category": "Hero Sections",
+              "note": "Same.",
+              "href": "/?layer=captured&site=zk-racing&category=Hero%20Sections"
+            },
+            {
+              "order": 5,
+              "title": "News grid 3x3",
+              "category": "Cards",
+              "note": "Nine news cards with photo, date, headline and excerpt, red button below.",
+              "href": "/?layer=captured&site=zk-racing&category=Cards"
+            },
+            {
+              "order": 6,
+              "title": "Social wall",
+              "category": "Image and Video Galleries",
+              "note": "Masonry of social posts with images and 'View on Facebook' links.",
+              "href": "/?layer=captured&site=zk-racing&category=Image%20and%20Video%20Galleries"
+            },
+            {
+              "order": 7,
+              "title": "Black footer with latest news and map",
+              "category": "Footers",
+              "note": "Contact, links, latest news thumbnails and a map.",
+              "href": "/?layer=captured&site=zk-racing&category=Footers"
+            }
+          ]
+        }
+      ]
+    },
+    "senicode": {
+      "siteId": "senicode",
+      "siteName": "Senicode Solutions",
+      "summary": "Captured homepage flow distilled into 10 ordered building blocks for reference structure mapping.",
+      "families": [
+        {
+          "id": "senicode-homepage",
+          "name": "Senicode Solutions Homepage Blueprint",
+          "pageCount": 1,
+          "recommendedWhen": "Executive craft discipline—using this studio's client sites for visual diversity and this page for build-quality standards.",
+          "samplePages": [],
+          "orderedBlocks": [
+            {
+              "order": 1,
+              "title": "Centred headline with rotating teal line and tilted site strip",
+              "category": "Hero Sections",
+              "note": "Centred two-line headline, the second line in teal and rotating, two buttons, then a row of client site screenshots tilted in 3D, partner logos at the bottom, faint constellation network in the background.",
+              "href": "/?layer=captured&site=senicode&category=Hero%20Sections"
+            },
+            {
+              "order": 2,
+              "title": "Transparent nav with white pill CTA",
+              "category": "Navbars",
+              "note": "Logo left, centred text links with dropdown chevrons, white pill 'Contact Us' right, over the dark hero.",
+              "href": "/?layer=captured&site=senicode&category=Navbars"
+            },
+            {
+              "order": 3,
+              "title": "Teal button with arrow",
+              "category": "Buttons and Hover States",
+              "note": "Solid teal rounded button with arrow.",
+              "href": "/?layer=captured&site=senicode&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 4,
+              "title": "Hover lightens with ripple",
+              "category": "Buttons and Hover States",
+              "note": "Hover lightens to pale teal and a circular ripple follows the cursor.",
+              "href": "/?layer=captured&site=senicode&category=Buttons%20and%20Hover%20States"
+            },
+            {
+              "order": 5,
+              "title": "Rotating second line",
+              "category": "Hero Sections",
+              "note": "Second line of the headline swaps words (Software That Fits / Web Apps That Scale / Websites That Convert).",
+              "href": "/?layer=captured&site=senicode&category=Hero%20Sections"
+            },
+            {
+              "order": 6,
+              "title": "Hero",
+              "category": "Hero Sections",
+              "note": "Same hero with partner logos.",
+              "href": "/?layer=captured&site=senicode&category=Hero%20Sections"
+            },
+            {
+              "order": 7,
+              "title": "Service cards on white",
+              "category": "Cards",
+              "note": "Three white service cards with small icons and 'Learn more' links.",
+              "href": "/?layer=captured&site=senicode&category=Cards"
+            },
+            {
+              "order": 8,
+              "title": "Product cards with 3D illustrations",
+              "category": "Cards",
+              "note": "Three cards for SaaS products, each with a colourful 3D illustration, tags and a visit link.",
+              "href": "/?layer=captured&site=senicode&category=Cards"
+            },
+            {
+              "order": 9,
+              "title": "Portfolio carousel with arrows",
+              "category": "Carousels and Sliders",
+              "note": "Cards of client sites with a screenshot, category tag and short description, small arrow buttons.",
+              "href": "/?layer=captured&site=senicode&category=Carousels%20and%20Sliders"
+            },
+            {
+              "order": 10,
+              "title": "CTA card overlapping a dark footer",
+              "category": "Footers",
+              "note": "A white CTA card with floating screenshots overlaps the top of the navy footer.",
+              "href": "/?layer=captured&site=senicode&category=Footers"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

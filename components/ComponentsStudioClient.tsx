@@ -14,6 +14,7 @@ import { WEBSITE_TYPES } from "../registry/references";
 interface ComponentsStudioClientProps {
   capturedElements: CapturedElementRecord[];
   rawClipsCount: number;
+  mondaySubpagesCount?: number;
 }
 
 const PAGE_SIZE = 24;
@@ -21,6 +22,7 @@ const PAGE_SIZE = 24;
 export default function ComponentsStudioClient({
   capturedElements,
   rawClipsCount,
+  mondaySubpagesCount = 0,
 }: ComponentsStudioClientProps) {
   const searchParams = useSearchParams();
 
@@ -30,6 +32,7 @@ export default function ComponentsStudioClient({
   const initialDevice = (searchParams.get("device") as "all" | "desktop" | "phone") || "all";
   const initialType = searchParams.get("type") || "all";
   const initialQuery = searchParams.get("q") || "";
+  const initialIncludeSubpages = searchParams.get("includeSubpages") === "1";
 
   const [layer, setLayer] = useState<"all" | "living" | "captured">(
     ["all", "living", "captured"].includes(initialLayer) ? initialLayer : "all",
@@ -45,6 +48,10 @@ export default function ComponentsStudioClient({
   const [rawClips, setRawClips] = useState<CapturedElementRecord[] | null>(null);
   const [loadingRaw, setLoadingRaw] = useState<boolean>(false);
   const [rawError, setRawError] = useState<string | null>(null);
+  const [showMondaySubpages, setShowMondaySubpages] = useState<boolean>(initialIncludeSubpages);
+  const [mondaySubpages, setMondaySubpages] = useState<CapturedElementRecord[] | null>(null);
+  const [loadingSubpages, setLoadingSubpages] = useState<boolean>(false);
+  const [subpagesError, setSubpagesError] = useState<string | null>(null);
   const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
   const [lightbox, setLightbox] = useState<MediaLightboxItem | null>(null);
 
@@ -59,6 +66,7 @@ export default function ComponentsStudioClient({
     websiteTypeFilter,
     styleTagFilter,
     showRawClips,
+    showMondaySubpages,
   ]);
 
   useEffect(() => {
@@ -80,12 +88,35 @@ export default function ComponentsStudioClient({
       });
   }, [showRawClips, rawClips, loadingRaw]);
 
+  useEffect(() => {
+    if (!showMondaySubpages || mondaySubpages !== null || loadingSubpages) return;
+    setLoadingSubpages(true);
+    setSubpagesError(null);
+    fetch("/inspo/monday/subpage-sections.json")
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data: CapturedElementRecord[]) => {
+        setMondaySubpages(data);
+        setLoadingSubpages(false);
+      })
+      .catch(() => {
+        setSubpagesError("Unable to load monday.com subpage sections right now.");
+        setLoadingSubpages(false);
+      });
+  }, [showMondaySubpages, mondaySubpages, loadingSubpages]);
+
   const activeCapturedPool = useMemo(() => {
-    if (showRawClips && rawClips) {
-      return [...capturedElements, ...rawClips];
+    const out = [...capturedElements];
+    if (showMondaySubpages && mondaySubpages) {
+      out.push(...mondaySubpages);
     }
-    return capturedElements;
-  }, [capturedElements, showRawClips, rawClips]);
+    if (showRawClips && rawClips) {
+      out.push(...rawClips);
+    }
+    return out;
+  }, [capturedElements, showMondaySubpages, mondaySubpages, showRawClips, rawClips]);
 
   const siteOptions = useMemo(() => {
     const map = new Map<string, string>();
@@ -208,6 +239,9 @@ export default function ComponentsStudioClient({
         el.label.toLowerCase().includes(q) ||
         el.siteName.toLowerCase().includes(q) ||
         el.category.toLowerCase().includes(q) ||
+        (el.sourcePageSlug || "").toLowerCase().includes(q) ||
+        (el.sourcePageTitle || "").toLowerCase().includes(q) ||
+        (el.sourcePageFamily || "").toLowerCase().includes(q) ||
         el.design_note.toLowerCase().includes(q) ||
         el.tech_note.toLowerCase().includes(q) ||
         (el.style || []).some((tag) => tag.toLowerCase().includes(q))
@@ -236,6 +270,7 @@ export default function ComponentsStudioClient({
     setWebsiteTypeFilter("all");
     setStyleTagFilter("all");
     setShowRawClips(false);
+    setShowMondaySubpages(false);
   };
 
   return (
@@ -363,18 +398,42 @@ export default function ComponentsStudioClient({
                   ))}
                 </select>
 
-                <label className="ml-auto inline-flex min-h-[38px] cursor-pointer items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/70 px-3 py-1 text-xs text-zinc-300">
-                  <input
-                    type="checkbox"
-                    checked={showRawClips}
-                    onChange={(e) => setShowRawClips(e.target.checked)}
-                    className="h-3.5 w-3.5 accent-emerald-400"
-                  />
-                  <span>
-                    Show raw section clips ({rawClipsCount})
-                  </span>
-                </label>
+                <div className="ml-auto flex flex-wrap items-center gap-2">
+                  {mondaySubpagesCount > 0 ? (
+                    <label className="inline-flex min-h-[38px] cursor-pointer items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/70 px-3 py-1 text-xs text-zinc-300">
+                      <input
+                        type="checkbox"
+                        checked={showMondaySubpages}
+                        onChange={(e) => setShowMondaySubpages(e.target.checked)}
+                        className="h-3.5 w-3.5 accent-cyan-400"
+                      />
+                      <span>
+                        Include monday.com subpage sections ({mondaySubpagesCount})
+                      </span>
+                    </label>
+                  ) : null}
 
+                  <label className="inline-flex min-h-[38px] cursor-pointer items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/70 px-3 py-1 text-xs text-zinc-300">
+                    <input
+                      type="checkbox"
+                      checked={showRawClips}
+                      onChange={(e) => setShowRawClips(e.target.checked)}
+                      className="h-3.5 w-3.5 accent-emerald-400"
+                    />
+                    <span>
+                      Show raw section clips ({rawClipsCount})
+                    </span>
+                  </label>
+                </div>
+
+                {loadingSubpages ? (
+                  <span className="font-mono text-[11px] text-cyan-400">
+                    Loading monday.com subpage sections...
+                  </span>
+                ) : null}
+                {subpagesError ? (
+                  <span className="font-mono text-[11px] text-zinc-400">{subpagesError}</span>
+                ) : null}
                 {loadingRaw ? (
                   <span className="font-mono text-[11px] text-sky-400">Loading raw clips...</span>
                 ) : null}

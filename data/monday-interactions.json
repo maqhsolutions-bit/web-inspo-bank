@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "it",
+    "title": "Department page v2 — Underline tabs & Accordion mock swap",
+    "screenshot": "/inspo/monday/pages/interactions/it-tabs-accordion.jpg",
+    "url": "https://monday.com/w/departments/it",
+    "mechanism": "Webflow [data-w-tab] underline tabs (Request Intake / Knowledge management / Incident Detection) and Webflow tab-driven accordion rows (Smart IT ticket routing / People and agents as one team / AI your team will actually use) using CSS 0.25s ease transitions and .w--tab-active panel visibility swaps.",
+    "nextjsFit": "Rebuild cleanly in React with role=\"tablist\", arrow-key switching, and CSS transition or Framer Motion layoutId underline (zero Webflow runtime dependency)."
+  },
+  {
+    "slug": "pmo",
+    "title": "Department page (agent era) — Agent slider & scroll-lit workflow",
+    "screenshot": "/inspo/monday/pages/interactions/pmo-interactive.jpg",
+    "url": "https://monday.com/departments/pmo",
+    "mechanism": "Horizontal agent card carousel with interactive step chips (Builds project plan, Maps dependencies, Assigns owners), circular prev/next navigation buttons, and GSAP + ScrollTrigger stage highlights.",
+    "nextjsFit": "Rebuild with CSS scroll-snap card rail + native IntersectionObserver step watcher (saves external slider/Webflow scripts on mobile)."
+  },
+  {
+    "slug": "crm",
+    "title": "Product sub-brand — Sticky stacking colour cards & revenue pill tabs",
+    "screenshot": "/inspo/monday/pages/interactions/crm-stacking-cards.jpg",
+    "url": "https://monday.com/crm",
+    "mechanism": "Measured live: 4 full-width rounded cards (.hp-sticky-card-slider._01 through ._04) using pure CSS position: sticky with staggered +16px top offsets (120px, 136px, 152px, 168px) inside tall scroll wrappers, paired with 4 clickable revenue-stage pill tabs (Generate & qualify, Build & nurture, Discover & close, Retain & expand).",
+    "nextjsFit": "100% pure CSS position: sticky + top-[120px/136px/152px/168px] on md+ (stacked linearly without sticky on <768px phones); zero JS scroll hijacking required."
+  },
+  {
+    "slug": "pricing",
+    "title": "Pricing page — 5-tier grid, Yearly/Monthly toggle & AI credits mini-cards",
+    "screenshot": "/inspo/monday/pages/interactions/pricing-toggles.jpg",
+    "url": "https://monday.com/pricing",
+    "mechanism": "Seat-count combobox selector alongside Yearly (SAVE 18%) / Monthly billing switcher updating per-seat prices, billed totals, crossed-out original totals, promotional callouts, and inline AI credits mini-cards inside each plan column.",
+    "nextjsFit": "Pure React state seat/billing multiplier with strict tabular-nums typography; stack 5 plans into clean single-column cards on <768px with recommended tier order-first."
+  }
+]
